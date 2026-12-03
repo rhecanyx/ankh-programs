@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-02T03:05:00.271Z",
+  "updatedAt": "2026-12-03T07:52:53.074Z",
   "programs": [
     {
       "id": "ghidra",
@@ -369,56 +369,56 @@
     {
       "id": "vectorcraft",
       "name": "VectorCraft",
-      "version": "0.25.1",
+      "version": "0.25.2",
       "description": "Vektör tabanlı illüstrasyon ve çizim hazırlamaya yönelik açık kaynaklı uygulamadır. Piksel fotoğrafı boyamak yerine çizgi, eğri, şekil ve yollarla çalışmak isteyenler için tasarlanmıştır. Logo taslakları, ikonlar, teknik olmayan diyagramlar ve farklı boyutlarda kullanılacak çizimler için değerlendirilebilir. Komut API’si üzerinden otomasyon imkânı da sunar. Bir fotoğraf editörü değildir; kendi belge ve dışa aktarma seçenekleriyle ayrı çalışır.",
       "license": "MIT OR Apache-2.0",
       "guide": "Mac’te DMG’yi açıp VectorCraft uygulamasını Applications klasörüne taşı. Windows’ta MSI kurulumunu çalıştır. Mac paketi Intel ve Apple Silicon içindir; Windows paketi x64 içindir. Program Ankh’tan bağımsız açılır ve kendi dosya/ayarlarını kullanır. Ek hesap, font, medya, eklenti veya çevrimiçi hizmet gerektiren işlevler ayrıca kurulum isteyebilir. Bu projeler erken geliştirme aşamasındadır; ilk kullanımdan önce örnek dosyayla dene ve özgün belgelerini koru. Arşivlenen paket değiştirilmeden alınmıştır; Ankh tarafından yeniden derlenmemiştir.",
       "upstream": "storytold/vectorcraft",
-      "releaseUrl": "https://github.com/rhecanyx/ankh-programs/releases/tag/vectorcraft-v0.25.1",
+      "releaseUrl": "https://github.com/rhecanyx/ankh-programs/releases/tag/vectorcraft-v0.25.2",
       "assets": [
         {
           "platform": "darwin",
           "arch": "universal",
-          "name": "vectorcraft-0.25.1-macos-universal.dmg",
-          "url": "https://github.com/rhecanyx/ankh-programs/releases/download/vectorcraft-v0.25.1/vectorcraft-0.25.1-macos-universal.dmg",
-          "size": 295092536,
-          "sha256": "1f6e1e0a9fb894c7653aceb1e9d84ac9cd31b46fcf4d1c6f7f4e10b203c7d13b"
+          "name": "vectorcraft-0.25.2-macos-universal.dmg",
+          "url": "https://github.com/rhecanyx/ankh-programs/releases/download/vectorcraft-v0.25.2/vectorcraft-0.25.2-macos-universal.dmg",
+          "size": 295301754,
+          "sha256": "b19f14d4a61b930f235dee7f519e73d0efd476a261183691e58afdff9e1f2221"
         },
         {
           "platform": "win32",
           "arch": "x64",
-          "name": "vectorcraft-0.25.1-windows-x64.msi",
-          "url": "https://github.com/rhecanyx/ankh-programs/releases/download/vectorcraft-v0.25.1/vectorcraft-0.25.1-windows-x64.msi",
-          "size": 184864768,
-          "sha256": "68785bcf89405568fe6762124a3a359063706a7c5ab4f74c36238ea6027fb525"
+          "name": "vectorcraft-0.25.2-windows-x64.msi",
+          "url": "https://github.com/rhecanyx/ankh-programs/releases/download/vectorcraft-v0.25.2/vectorcraft-0.25.2-windows-x64.msi",
+          "size": 185028608,
+          "sha256": "cf2aee1b1b611b4503a5c4dc5f4791d4c0067c53429bf3288918a53fb0e01320"
         }
       ]
     },
     {
       "id": "pdfcraft",
       "name": "PDFCraft",
-      "version": "0.23.1",
+      "version": "0.23.2",
       "description": "PDF belgelerini açma, görüntüleme ve inceleme için geliştirilen açık kaynaklı uygulamadır. Yazı tipleri, farklı alfabeler, görseller ve sayfa bileşenleri içeren PDF’leri masaüstünde ele almak için kullanılabilir. Bir kelime işlemci veya Acrobat’ın tüm özelliklerini birebir sunan bir ürün olarak düşünülmemelidir. Özellikle karmaşık veya önemli belgelerde görüntüleme ve düzenleme sonuçlarını özgün dosyayla karşılaştırmak gerekir.",
       "license": "MIT OR Apache-2.0",
       "guide": "Mac’te DMG’yi açıp PDFCraft uygulamasını Applications klasörüne taşı. Windows’ta MSI kurulumunu çalıştır. Mac paketi Intel ve Apple Silicon içindir; Windows paketi x64 içindir. Program Ankh’tan bağımsız açılır ve kendi dosya/ayarlarını kullanır. Ek hesap, font, medya, eklenti veya çevrimiçi hizmet gerektiren işlevler ayrıca kurulum isteyebilir. Bu projeler erken geliştirme aşamasındadır; ilk kullanımdan önce örnek dosyayla dene ve özgün belgelerini koru. Arşivlenen paket değiştirilmeden alınmıştır; Ankh tarafından yeniden derlenmemiştir.",
       "upstream": "storytold/pdfcraft",
-      "releaseUrl": "https://github.com/rhecanyx/ankh-programs/releases/tag/pdfcraft-v0.23.1",
+      "releaseUrl": "https://github.com/rhecanyx/ankh-programs/releases/tag/pdfcraft-v0.23.2",
       "assets": [
         {
           "platform": "darwin",
           "arch": "universal",
-          "name": "pdfcraft-0.23.1-macos-universal.dmg",
-          "url": "https://github.com/rhecanyx/ankh-programs/releases/download/pdfcraft-v0.23.1/pdfcraft-0.23.1-macos-universal.dmg",
-          "size": 207498982,
-          "sha256": "291fea632b2f1acecc9e8830ad6807a47a014f626c78aed5f06d99cbfad60fe1"
+          "name": "pdfcraft-0.23.2-macos-universal.dmg",
+          "url": "https://github.com/rhecanyx/ankh-programs/releases/download/pdfcraft-v0.23.2/pdfcraft-0.23.2-macos-universal.dmg",
+          "size": 207670216,
+          "sha256": "26aefff5acf556411ba715586a4e299290466a6e45c9950c98b2806b977ac564"
         },
         {
           "platform": "win32",
           "arch": "x64",
-          "name": "pdfcraft-0.23.1-windows-x64.msi",
-          "url": "https://github.com/rhecanyx/ankh-programs/releases/download/pdfcraft-v0.23.1/pdfcraft-0.23.1-windows-x64.msi",
-          "size": 129679360,
-          "sha256": "fbc2216ed64053ccf48f088c58d1bd3b2408b218314064630eabafe8df33a5af"
+          "name": "pdfcraft-0.23.2-windows-x64.msi",
+          "url": "https://github.com/rhecanyx/ankh-programs/releases/download/pdfcraft-v0.23.2/pdfcraft-0.23.2-windows-x64.msi",
+          "size": 129761280,
+          "sha256": "3cef8bbf778e67c9f923d23ab8d63ca394c1fc2314bdb51a83d9248154b62512"
         }
       ]
     }
