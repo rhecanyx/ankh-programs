@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-04T15:03:43.909Z",
+  "updatedAt": "2026-12-05T15:47:13.749Z",
   "programs": [
     {
       "id": "ghidra",
@@ -397,28 +397,28 @@
     {
       "id": "wordcraft",
       "name": "WordCraft",
-      "version": "0.20.0",
+      "version": "0.20.1",
       "description": "Metin belgeleri hazırlamak ve düzenlemek için açık kaynaklı kelime işlemcidir. Şerit menü, stiller, tablolar, değişiklik izleme, başvurular ve adres mektup birleştirme gibi belge iş akışları sunar. DOCX dosyalarını okuyup yazabilir. Mektup, rapor ve benzeri belgeler için kullanılabilir; karmaşık Word belgelerinde sayfa düzeni, font ve özel özellik uyumluluğunu teslimden önce kontrol etmek gerekir.",
       "license": "MIT OR Apache-2.0",
       "guide": "Mac’te DMG’yi açıp WordCraft uygulamasını Applications klasörüne taşı. Windows’ta MSI kurulumunu çalıştır. Mac paketi Intel ve Apple Silicon içindir; Windows paketi x64 içindir. Program Ankh’tan bağımsız açılır ve kendi dosya/ayarlarını kullanır. Ek hesap, font, medya, eklenti veya çevrimiçi hizmet gerektiren işlevler ayrıca kurulum isteyebilir. Bu projeler erken geliştirme aşamasındadır; ilk kullanımdan önce örnek dosyayla dene ve özgün belgelerini koru. Arşivlenen paket değiştirilmeden alınmıştır; Ankh tarafından yeniden derlenmemiştir.",
       "upstream": "storytold/wordcraft",
-      "releaseUrl": "https://github.com/rhecanyx/ankh-programs/releases/tag/wordcraft-v0.20.0",
+      "releaseUrl": "https://github.com/rhecanyx/ankh-programs/releases/tag/wordcraft-v0.20.1",
       "assets": [
         {
           "platform": "darwin",
           "arch": "universal",
-          "name": "wordcraft-0.20.0-macos-universal.dmg",
-          "url": "https://github.com/rhecanyx/ankh-programs/releases/download/wordcraft-v0.20.0/wordcraft-0.20.0-macos-universal.dmg",
-          "size": 339055850,
-          "sha256": "2718fc820d56e9f1a62dd1803a482f8f339a8068144abc4af779bc15c0f4cfbb"
+          "name": "wordcraft-0.20.1-macos-universal.dmg",
+          "url": "https://github.com/rhecanyx/ankh-programs/releases/download/wordcraft-v0.20.1/wordcraft-0.20.1-macos-universal.dmg",
+          "size": 339023215,
+          "sha256": "7729c6a2e8bcdd959193f4ad31e5489b98eec1835996518d132fa83436f86d0f"
         },
         {
           "platform": "win32",
           "arch": "x64",
-          "name": "wordcraft-0.20.0-windows-x64.msi",
-          "url": "https://github.com/rhecanyx/ankh-programs/releases/download/wordcraft-v0.20.0/wordcraft-0.20.0-windows-x64.msi",
-          "size": 130920448,
-          "sha256": "29a59603b08badcbe4f20cb9d01eb1902faba89227116881c8b997417d599d53"
+          "name": "wordcraft-0.20.1-windows-x64.msi",
+          "url": "https://github.com/rhecanyx/ankh-programs/releases/download/wordcraft-v0.20.1/wordcraft-0.20.1-windows-x64.msi",
+          "size": 130940928,
+          "sha256": "6bcbf05ee46c1c0f314cc5a28f1f61586bf566d08c0b60cff3c0fef7a4bfe018"
         }
       ]
     }
