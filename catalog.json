@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-05T15:47:13.749Z",
+  "updatedAt": "2026-12-06T15:49:50.915Z",
   "programs": [
     {
       "id": "ghidra",
@@ -27,34 +27,6 @@
           "url": "https://github.com/rhecanyx/ankh-programs/releases/download/ghidra-v12.2.0/ghidra_12.2_PUBLIC_20261016.zip",
           "size": 569712708,
           "sha256": "2c2cd776db3c1f6a097ba418922378ac3649cadd5e844a6f5f088ae628a7be67"
-        }
-      ]
-    },
-    {
-      "id": "photocraft",
-      "name": "PhotoCraft",
-      "version": "0.23.1",
-      "description": "Fotoğraf ve piksel tabanlı görseller üzerinde çalışmak için açık kaynaklı masaüstü düzenleyicisidir. Katmanlar, maskeler, seçimler, düzenleme panelleri ve filtrelerle bir görselin farklı bölümlerini ayrı ayrı işleyebilirsin. Fotoğraf rötuşu, sosyal medya görseli ve birden çok görseli birleştirme gibi işler için uygundur. Photoshop benzeri bir çalışma düzeni sunar; bu, Photoshop’un kendisi olduğu veya tüm dosyaları/eklentileri eksiksiz desteklediği anlamına gelmez.",
-      "license": "MIT OR Apache-2.0",
-      "guide": "Mac’te DMG’yi açıp PhotoCraft uygulamasını Applications klasörüne taşı. Windows’ta MSI kurulumunu çalıştır. Mac paketi Intel ve Apple Silicon içindir; Windows paketi x64 içindir. Program Ankh’tan bağımsız açılır ve kendi dosya/ayarlarını kullanır. Ek hesap, font, medya, eklenti veya çevrimiçi hizmet gerektiren işlevler ayrıca kurulum isteyebilir. Bu projeler erken geliştirme aşamasındadır; ilk kullanımdan önce örnek dosyayla dene ve özgün belgelerini koru. Arşivlenen paket değiştirilmeden alınmıştır; Ankh tarafından yeniden derlenmemiştir.",
-      "upstream": "storytold/photocraft",
-      "releaseUrl": "https://github.com/rhecanyx/ankh-programs/releases/tag/photocraft-v0.23.1",
-      "assets": [
-        {
-          "platform": "darwin",
-          "arch": "universal",
-          "name": "photocraft-0.23.1-macos-universal.dmg",
-          "url": "https://github.com/rhecanyx/ankh-programs/releases/download/photocraft-v0.23.1/photocraft-0.23.1-macos-universal.dmg",
-          "size": 274188048,
-          "sha256": "606a52917188c65dc71709781180a0e3244e0f3b7f40b2f5b80170e87364420d"
-        },
-        {
-          "platform": "win32",
-          "arch": "x64",
-          "name": "photocraft-0.23.1-windows-x64.msi",
-          "url": "https://github.com/rhecanyx/ankh-programs/releases/download/photocraft-v0.23.1/photocraft-0.23.1-windows-x64.msi",
-          "size": 118427648,
-          "sha256": "de757802d8a12a41718ba24248c281d83f3bbecd64c5230f46f10c7f62070671"
         }
       ]
     },
@@ -311,34 +283,6 @@
       ]
     },
     {
-      "id": "figcraft",
-      "name": "FigCraft",
-      "version": "0.19.0",
-      "description": "Arayüz ve ekran tasarımı hazırlamak için geliştirilen yerel tasarım uygulamasıdır. Araç çubuğu, katman paneli ve tasarım özellikleriyle ekran öğelerini bir belge üzerinde düzenlemeye yöneliktir. Web sitesi veya uygulama ekranlarının görsel taslaklarını oluşturmak için değerlendirilebilir. Yerel belgelerle çevrimdışı çalışmayı hedefler; Ankh’taki ortak notlar sistemiyle bağlı değildir ve Figma’nın bulut özelliklerini otomatik olarak sağlamaz.",
-      "license": "MIT OR Apache-2.0",
-      "guide": "Mac’te DMG’yi açıp FigCraft uygulamasını Applications klasörüne taşı. Windows’ta MSI kurulumunu çalıştır. Mac paketi Intel ve Apple Silicon içindir; Windows paketi x64 içindir. Program Ankh’tan bağımsız açılır ve kendi dosya/ayarlarını kullanır. Ek hesap, font, medya, eklenti veya çevrimiçi hizmet gerektiren işlevler ayrıca kurulum isteyebilir. Bu projeler erken geliştirme aşamasındadır; ilk kullanımdan önce örnek dosyayla dene ve özgün belgelerini koru. Arşivlenen paket değiştirilmeden alınmıştır; Ankh tarafından yeniden derlenmemiştir.",
-      "upstream": "storytold/figcraft",
-      "releaseUrl": "https://github.com/rhecanyx/ankh-programs/releases/tag/figcraft-v0.19.0",
-      "assets": [
-        {
-          "platform": "darwin",
-          "arch": "universal",
-          "name": "figcraft-0.19.0-macos-universal.dmg",
-          "url": "https://github.com/rhecanyx/ankh-programs/releases/download/figcraft-v0.19.0/figcraft-0.19.0-macos-universal.dmg",
-          "size": 133772045,
-          "sha256": "42310e6653ed43124a167a566e43a0837897579f008276323eda62ab4a51448e"
-        },
-        {
-          "platform": "win32",
-          "arch": "x64",
-          "name": "figcraft-0.19.0-windows-x64.msi",
-          "url": "https://github.com/rhecanyx/ankh-programs/releases/download/figcraft-v0.19.0/figcraft-0.19.0-windows-x64.msi",
-          "size": 94363648,
-          "sha256": "cb5562d3bb093b5035329b85378f35c1564062256c346fcf0eb859a287dd8764"
-        }
-      ]
-    },
-    {
       "id": "vectorcraft",
       "name": "VectorCraft",
       "version": "0.25.2",
@@ -419,6 +363,62 @@
           "url": "https://github.com/rhecanyx/ankh-programs/releases/download/wordcraft-v0.20.1/wordcraft-0.20.1-windows-x64.msi",
           "size": 130940928,
           "sha256": "6bcbf05ee46c1c0f314cc5a28f1f61586bf566d08c0b60cff3c0fef7a4bfe018"
+        }
+      ]
+    },
+    {
+      "id": "photocraft",
+      "name": "PhotoCraft",
+      "version": "0.24.1",
+      "description": "Fotoğraf ve piksel tabanlı görseller üzerinde çalışmak için açık kaynaklı masaüstü düzenleyicisidir. Katmanlar, maskeler, seçimler, düzenleme panelleri ve filtrelerle bir görselin farklı bölümlerini ayrı ayrı işleyebilirsin. Fotoğraf rötuşu, sosyal medya görseli ve birden çok görseli birleştirme gibi işler için uygundur. Photoshop benzeri bir çalışma düzeni sunar; bu, Photoshop’un kendisi olduğu veya tüm dosyaları/eklentileri eksiksiz desteklediği anlamına gelmez.",
+      "license": "MIT OR Apache-2.0",
+      "guide": "Mac’te DMG’yi açıp PhotoCraft uygulamasını Applications klasörüne taşı. Windows’ta MSI kurulumunu çalıştır. Mac paketi Intel ve Apple Silicon içindir; Windows paketi x64 içindir. Program Ankh’tan bağımsız açılır ve kendi dosya/ayarlarını kullanır. Ek hesap, font, medya, eklenti veya çevrimiçi hizmet gerektiren işlevler ayrıca kurulum isteyebilir. Bu projeler erken geliştirme aşamasındadır; ilk kullanımdan önce örnek dosyayla dene ve özgün belgelerini koru. Arşivlenen paket değiştirilmeden alınmıştır; Ankh tarafından yeniden derlenmemiştir.",
+      "upstream": "storytold/photocraft",
+      "releaseUrl": "https://github.com/rhecanyx/ankh-programs/releases/tag/photocraft-v0.24.1",
+      "assets": [
+        {
+          "platform": "darwin",
+          "arch": "universal",
+          "name": "photocraft-0.24.1-macos-universal.dmg",
+          "url": "https://github.com/rhecanyx/ankh-programs/releases/download/photocraft-v0.24.1/photocraft-0.24.1-macos-universal.dmg",
+          "size": 395492082,
+          "sha256": "42f821625362b33d9c8877e8af6602efc8af1ba912963dbe8dc0b168c262310d"
+        },
+        {
+          "platform": "win32",
+          "arch": "x64",
+          "name": "photocraft-0.24.1-windows-x64.msi",
+          "url": "https://github.com/rhecanyx/ankh-programs/releases/download/photocraft-v0.24.1/photocraft-0.24.1-windows-x64.msi",
+          "size": 163803136,
+          "sha256": "f6c51e6b6ea6b219d5e350ef63b43e928d4ac80b289e2d42b09cedbd8c1b121e"
+        }
+      ]
+    },
+    {
+      "id": "figcraft",
+      "name": "FigCraft",
+      "version": "0.20.0",
+      "description": "Arayüz ve ekran tasarımı hazırlamak için geliştirilen yerel tasarım uygulamasıdır. Araç çubuğu, katman paneli ve tasarım özellikleriyle ekran öğelerini bir belge üzerinde düzenlemeye yöneliktir. Web sitesi veya uygulama ekranlarının görsel taslaklarını oluşturmak için değerlendirilebilir. Yerel belgelerle çevrimdışı çalışmayı hedefler; Ankh’taki ortak notlar sistemiyle bağlı değildir ve Figma’nın bulut özelliklerini otomatik olarak sağlamaz.",
+      "license": "MIT OR Apache-2.0",
+      "guide": "Mac’te DMG’yi açıp FigCraft uygulamasını Applications klasörüne taşı. Windows’ta MSI kurulumunu çalıştır. Mac paketi Intel ve Apple Silicon içindir; Windows paketi x64 içindir. Program Ankh’tan bağımsız açılır ve kendi dosya/ayarlarını kullanır. Ek hesap, font, medya, eklenti veya çevrimiçi hizmet gerektiren işlevler ayrıca kurulum isteyebilir. Bu projeler erken geliştirme aşamasındadır; ilk kullanımdan önce örnek dosyayla dene ve özgün belgelerini koru. Arşivlenen paket değiştirilmeden alınmıştır; Ankh tarafından yeniden derlenmemiştir.",
+      "upstream": "storytold/figcraft",
+      "releaseUrl": "https://github.com/rhecanyx/ankh-programs/releases/tag/figcraft-v0.20.0",
+      "assets": [
+        {
+          "platform": "darwin",
+          "arch": "universal",
+          "name": "figcraft-0.20.0-macos-universal.dmg",
+          "url": "https://github.com/rhecanyx/ankh-programs/releases/download/figcraft-v0.20.0/figcraft-0.20.0-macos-universal.dmg",
+          "size": 253097970,
+          "sha256": "862249c3c6b1a814bd901e6d57275029324b84aa10175e4ed9b040e75d73887e"
+        },
+        {
+          "platform": "win32",
+          "arch": "x64",
+          "name": "figcraft-0.20.0-windows-x64.msi",
+          "url": "https://github.com/rhecanyx/ankh-programs/releases/download/figcraft-v0.20.0/figcraft-0.20.0-windows-x64.msi",
+          "size": 101314560,
+          "sha256": "09ea984a5fb1d385beba553af9852af3b1f6d632bc5dee92c809cc3c768316b7"
         }
       ]
     }
