@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-06T15:49:50.915Z",
+  "updatedAt": "2026-12-07T20:00:42.084Z",
   "programs": [
     {
       "id": "ghidra",
@@ -55,34 +55,6 @@
           "url": "https://github.com/rhecanyx/ankh-programs/releases/download/voicestudio-v0.5.8/VoiceStudio-0.5.8-win-x64.exe",
           "size": 232785545,
           "sha256": "11238cb8b08ea38b9b4e8e3050cd950ee2a2d3af1856d54e5ce6fb877444ad34"
-        }
-      ]
-    },
-    {
-      "id": "filmcraft",
-      "name": "FilmCraft",
-      "version": "0.21.0",
-      "description": "Video görüntülerini bir zaman çizelgesinde düzenleyen doğrusal olmayan kurgu uygulamasıdır. Klipleri sıraya dizme, kesme, sesle eşleştirme ve birden çok görüntü katmanını bir araya getirme gibi kurgu işleri için tasarlanmıştır. Tanıtım filmi, kısa video veya daha uzun bir kurgu projesi üzerinde çalışırken kullanılabilir. Proje erken geliştirme aşamasındadır; codec ve dosya uyumluluğunu kendi malzemenle kontrol etmek gerekir.",
-      "license": "MIT OR Apache-2.0",
-      "guide": "Mac’te DMG’yi açıp FilmCraft uygulamasını Applications klasörüne taşı. Windows’ta MSI kurulumunu çalıştır. Mac paketi Intel ve Apple Silicon içindir; Windows paketi x64 içindir. Program Ankh’tan bağımsız açılır ve kendi dosya/ayarlarını kullanır. Ek hesap, font, medya, eklenti veya çevrimiçi hizmet gerektiren işlevler ayrıca kurulum isteyebilir. Bu projeler erken geliştirme aşamasındadır; ilk kullanımdan önce örnek dosyayla dene ve özgün belgelerini koru. Arşivlenen paket değiştirilmeden alınmıştır; Ankh tarafından yeniden derlenmemiştir.",
-      "upstream": "storytold/filmcraft",
-      "releaseUrl": "https://github.com/rhecanyx/ankh-programs/releases/tag/filmcraft-v0.21.0",
-      "assets": [
-        {
-          "platform": "darwin",
-          "arch": "universal",
-          "name": "filmcraft-0.21.0-macos-universal.dmg",
-          "url": "https://github.com/rhecanyx/ankh-programs/releases/download/filmcraft-v0.21.0/filmcraft-0.21.0-macos-universal.dmg",
-          "size": 133971178,
-          "sha256": "9dd295d4796fda61bdf1ee44486ee8ab937f78d972087902e06211009e7de48e"
-        },
-        {
-          "platform": "win32",
-          "arch": "x64",
-          "name": "filmcraft-0.21.0-windows-x64.msi",
-          "url": "https://github.com/rhecanyx/ankh-programs/releases/download/filmcraft-v0.21.0/filmcraft-0.21.0-windows-x64.msi",
-          "size": 100438016,
-          "sha256": "9e43ee0234aff8a0002077cfa96d56dee9c18e2b8546ba7fad0a3b28781c158f"
         }
       ]
     },
@@ -283,34 +255,6 @@
       ]
     },
     {
-      "id": "vectorcraft",
-      "name": "VectorCraft",
-      "version": "0.25.2",
-      "description": "Vektör tabanlı illüstrasyon ve çizim hazırlamaya yönelik açık kaynaklı uygulamadır. Piksel fotoğrafı boyamak yerine çizgi, eğri, şekil ve yollarla çalışmak isteyenler için tasarlanmıştır. Logo taslakları, ikonlar, teknik olmayan diyagramlar ve farklı boyutlarda kullanılacak çizimler için değerlendirilebilir. Komut API’si üzerinden otomasyon imkânı da sunar. Bir fotoğraf editörü değildir; kendi belge ve dışa aktarma seçenekleriyle ayrı çalışır.",
-      "license": "MIT OR Apache-2.0",
-      "guide": "Mac’te DMG’yi açıp VectorCraft uygulamasını Applications klasörüne taşı. Windows’ta MSI kurulumunu çalıştır. Mac paketi Intel ve Apple Silicon içindir; Windows paketi x64 içindir. Program Ankh’tan bağımsız açılır ve kendi dosya/ayarlarını kullanır. Ek hesap, font, medya, eklenti veya çevrimiçi hizmet gerektiren işlevler ayrıca kurulum isteyebilir. Bu projeler erken geliştirme aşamasındadır; ilk kullanımdan önce örnek dosyayla dene ve özgün belgelerini koru. Arşivlenen paket değiştirilmeden alınmıştır; Ankh tarafından yeniden derlenmemiştir.",
-      "upstream": "storytold/vectorcraft",
-      "releaseUrl": "https://github.com/rhecanyx/ankh-programs/releases/tag/vectorcraft-v0.25.2",
-      "assets": [
-        {
-          "platform": "darwin",
-          "arch": "universal",
-          "name": "vectorcraft-0.25.2-macos-universal.dmg",
-          "url": "https://github.com/rhecanyx/ankh-programs/releases/download/vectorcraft-v0.25.2/vectorcraft-0.25.2-macos-universal.dmg",
-          "size": 295301754,
-          "sha256": "b19f14d4a61b930f235dee7f519e73d0efd476a261183691e58afdff9e1f2221"
-        },
-        {
-          "platform": "win32",
-          "arch": "x64",
-          "name": "vectorcraft-0.25.2-windows-x64.msi",
-          "url": "https://github.com/rhecanyx/ankh-programs/releases/download/vectorcraft-v0.25.2/vectorcraft-0.25.2-windows-x64.msi",
-          "size": 185028608,
-          "sha256": "cf2aee1b1b611b4503a5c4dc5f4791d4c0067c53429bf3288918a53fb0e01320"
-        }
-      ]
-    },
-    {
       "id": "pdfcraft",
       "name": "PDFCraft",
       "version": "0.23.2",
@@ -339,62 +283,6 @@
       ]
     },
     {
-      "id": "wordcraft",
-      "name": "WordCraft",
-      "version": "0.20.1",
-      "description": "Metin belgeleri hazırlamak ve düzenlemek için açık kaynaklı kelime işlemcidir. Şerit menü, stiller, tablolar, değişiklik izleme, başvurular ve adres mektup birleştirme gibi belge iş akışları sunar. DOCX dosyalarını okuyup yazabilir. Mektup, rapor ve benzeri belgeler için kullanılabilir; karmaşık Word belgelerinde sayfa düzeni, font ve özel özellik uyumluluğunu teslimden önce kontrol etmek gerekir.",
-      "license": "MIT OR Apache-2.0",
-      "guide": "Mac’te DMG’yi açıp WordCraft uygulamasını Applications klasörüne taşı. Windows’ta MSI kurulumunu çalıştır. Mac paketi Intel ve Apple Silicon içindir; Windows paketi x64 içindir. Program Ankh’tan bağımsız açılır ve kendi dosya/ayarlarını kullanır. Ek hesap, font, medya, eklenti veya çevrimiçi hizmet gerektiren işlevler ayrıca kurulum isteyebilir. Bu projeler erken geliştirme aşamasındadır; ilk kullanımdan önce örnek dosyayla dene ve özgün belgelerini koru. Arşivlenen paket değiştirilmeden alınmıştır; Ankh tarafından yeniden derlenmemiştir.",
-      "upstream": "storytold/wordcraft",
-      "releaseUrl": "https://github.com/rhecanyx/ankh-programs/releases/tag/wordcraft-v0.20.1",
-      "assets": [
-        {
-          "platform": "darwin",
-          "arch": "universal",
-          "name": "wordcraft-0.20.1-macos-universal.dmg",
-          "url": "https://github.com/rhecanyx/ankh-programs/releases/download/wordcraft-v0.20.1/wordcraft-0.20.1-macos-universal.dmg",
-          "size": 339023215,
-          "sha256": "7729c6a2e8bcdd959193f4ad31e5489b98eec1835996518d132fa83436f86d0f"
-        },
-        {
-          "platform": "win32",
-          "arch": "x64",
-          "name": "wordcraft-0.20.1-windows-x64.msi",
-          "url": "https://github.com/rhecanyx/ankh-programs/releases/download/wordcraft-v0.20.1/wordcraft-0.20.1-windows-x64.msi",
-          "size": 130940928,
-          "sha256": "6bcbf05ee46c1c0f314cc5a28f1f61586bf566d08c0b60cff3c0fef7a4bfe018"
-        }
-      ]
-    },
-    {
-      "id": "photocraft",
-      "name": "PhotoCraft",
-      "version": "0.24.1",
-      "description": "Fotoğraf ve piksel tabanlı görseller üzerinde çalışmak için açık kaynaklı masaüstü düzenleyicisidir. Katmanlar, maskeler, seçimler, düzenleme panelleri ve filtrelerle bir görselin farklı bölümlerini ayrı ayrı işleyebilirsin. Fotoğraf rötuşu, sosyal medya görseli ve birden çok görseli birleştirme gibi işler için uygundur. Photoshop benzeri bir çalışma düzeni sunar; bu, Photoshop’un kendisi olduğu veya tüm dosyaları/eklentileri eksiksiz desteklediği anlamına gelmez.",
-      "license": "MIT OR Apache-2.0",
-      "guide": "Mac’te DMG’yi açıp PhotoCraft uygulamasını Applications klasörüne taşı. Windows’ta MSI kurulumunu çalıştır. Mac paketi Intel ve Apple Silicon içindir; Windows paketi x64 içindir. Program Ankh’tan bağımsız açılır ve kendi dosya/ayarlarını kullanır. Ek hesap, font, medya, eklenti veya çevrimiçi hizmet gerektiren işlevler ayrıca kurulum isteyebilir. Bu projeler erken geliştirme aşamasındadır; ilk kullanımdan önce örnek dosyayla dene ve özgün belgelerini koru. Arşivlenen paket değiştirilmeden alınmıştır; Ankh tarafından yeniden derlenmemiştir.",
-      "upstream": "storytold/photocraft",
-      "releaseUrl": "https://github.com/rhecanyx/ankh-programs/releases/tag/photocraft-v0.24.1",
-      "assets": [
-        {
-          "platform": "darwin",
-          "arch": "universal",
-          "name": "photocraft-0.24.1-macos-universal.dmg",
-          "url": "https://github.com/rhecanyx/ankh-programs/releases/download/photocraft-v0.24.1/photocraft-0.24.1-macos-universal.dmg",
-          "size": 395492082,
-          "sha256": "42f821625362b33d9c8877e8af6602efc8af1ba912963dbe8dc0b168c262310d"
-        },
-        {
-          "platform": "win32",
-          "arch": "x64",
-          "name": "photocraft-0.24.1-windows-x64.msi",
-          "url": "https://github.com/rhecanyx/ankh-programs/releases/download/photocraft-v0.24.1/photocraft-0.24.1-windows-x64.msi",
-          "size": 163803136,
-          "sha256": "f6c51e6b6ea6b219d5e350ef63b43e928d4ac80b289e2d42b09cedbd8c1b121e"
-        }
-      ]
-    },
-    {
       "id": "figcraft",
       "name": "FigCraft",
       "version": "0.20.0",
@@ -419,6 +307,118 @@
           "url": "https://github.com/rhecanyx/ankh-programs/releases/download/figcraft-v0.20.0/figcraft-0.20.0-windows-x64.msi",
           "size": 101314560,
           "sha256": "09ea984a5fb1d385beba553af9852af3b1f6d632bc5dee92c809cc3c768316b7"
+        }
+      ]
+    },
+    {
+      "id": "photocraft",
+      "name": "PhotoCraft",
+      "version": "0.24.3",
+      "description": "Fotoğraf ve piksel tabanlı görseller üzerinde çalışmak için açık kaynaklı masaüstü düzenleyicisidir. Katmanlar, maskeler, seçimler, düzenleme panelleri ve filtrelerle bir görselin farklı bölümlerini ayrı ayrı işleyebilirsin. Fotoğraf rötuşu, sosyal medya görseli ve birden çok görseli birleştirme gibi işler için uygundur. Photoshop benzeri bir çalışma düzeni sunar; bu, Photoshop’un kendisi olduğu veya tüm dosyaları/eklentileri eksiksiz desteklediği anlamına gelmez.",
+      "license": "MIT OR Apache-2.0",
+      "guide": "Mac’te DMG’yi açıp PhotoCraft uygulamasını Applications klasörüne taşı. Windows’ta MSI kurulumunu çalıştır. Mac paketi Intel ve Apple Silicon içindir; Windows paketi x64 içindir. Program Ankh’tan bağımsız açılır ve kendi dosya/ayarlarını kullanır. Ek hesap, font, medya, eklenti veya çevrimiçi hizmet gerektiren işlevler ayrıca kurulum isteyebilir. Bu projeler erken geliştirme aşamasındadır; ilk kullanımdan önce örnek dosyayla dene ve özgün belgelerini koru. Arşivlenen paket değiştirilmeden alınmıştır; Ankh tarafından yeniden derlenmemiştir.",
+      "upstream": "storytold/photocraft",
+      "releaseUrl": "https://github.com/rhecanyx/ankh-programs/releases/tag/photocraft-v0.24.3",
+      "assets": [
+        {
+          "platform": "darwin",
+          "arch": "universal",
+          "name": "photocraft-0.24.3-macos-universal.dmg",
+          "url": "https://github.com/rhecanyx/ankh-programs/releases/download/photocraft-v0.24.3/photocraft-0.24.3-macos-universal.dmg",
+          "size": 398472545,
+          "sha256": "d6da628a26a35c45874c2591ec8c32beb9c790190618b09cc8a9f73d5d196853"
+        },
+        {
+          "platform": "win32",
+          "arch": "x64",
+          "name": "photocraft-0.24.3-windows-x64.msi",
+          "url": "https://github.com/rhecanyx/ankh-programs/releases/download/photocraft-v0.24.3/photocraft-0.24.3-windows-x64.msi",
+          "size": 164851712,
+          "sha256": "26fb49f33dab1f8bd148f774aa18f42f5dd59561c99966dd3e0972b34fa1368b"
+        }
+      ]
+    },
+    {
+      "id": "vectorcraft",
+      "name": "VectorCraft",
+      "version": "0.25.3",
+      "description": "Vektör tabanlı illüstrasyon ve çizim hazırlamaya yönelik açık kaynaklı uygulamadır. Piksel fotoğrafı boyamak yerine çizgi, eğri, şekil ve yollarla çalışmak isteyenler için tasarlanmıştır. Logo taslakları, ikonlar, teknik olmayan diyagramlar ve farklı boyutlarda kullanılacak çizimler için değerlendirilebilir. Komut API’si üzerinden otomasyon imkânı da sunar. Bir fotoğraf editörü değildir; kendi belge ve dışa aktarma seçenekleriyle ayrı çalışır.",
+      "license": "MIT OR Apache-2.0",
+      "guide": "Mac’te DMG’yi açıp VectorCraft uygulamasını Applications klasörüne taşı. Windows’ta MSI kurulumunu çalıştır. Mac paketi Intel ve Apple Silicon içindir; Windows paketi x64 içindir. Program Ankh’tan bağımsız açılır ve kendi dosya/ayarlarını kullanır. Ek hesap, font, medya, eklenti veya çevrimiçi hizmet gerektiren işlevler ayrıca kurulum isteyebilir. Bu projeler erken geliştirme aşamasındadır; ilk kullanımdan önce örnek dosyayla dene ve özgün belgelerini koru. Arşivlenen paket değiştirilmeden alınmıştır; Ankh tarafından yeniden derlenmemiştir.",
+      "upstream": "storytold/vectorcraft",
+      "releaseUrl": "https://github.com/rhecanyx/ankh-programs/releases/tag/vectorcraft-v0.25.3",
+      "assets": [
+        {
+          "platform": "darwin",
+          "arch": "universal",
+          "name": "vectorcraft-0.25.3-macos-universal.dmg",
+          "url": "https://github.com/rhecanyx/ankh-programs/releases/download/vectorcraft-v0.25.3/vectorcraft-0.25.3-macos-universal.dmg",
+          "size": 493534741,
+          "sha256": "140024ce2f21ad467207f4d87aa7e815024cfc1e49c3e4ab26d19a942135c6f1"
+        },
+        {
+          "platform": "win32",
+          "arch": "x64",
+          "name": "vectorcraft-0.25.3-windows-x64.msi",
+          "url": "https://github.com/rhecanyx/ankh-programs/releases/download/vectorcraft-v0.25.3/vectorcraft-0.25.3-windows-x64.msi",
+          "size": 204034048,
+          "sha256": "bcc7c222e5cefaeca646ef45b885528e53926fc6247ac27fa47c4dad016b0268"
+        }
+      ]
+    },
+    {
+      "id": "filmcraft",
+      "name": "FilmCraft",
+      "version": "0.21.1",
+      "description": "Video görüntülerini bir zaman çizelgesinde düzenleyen doğrusal olmayan kurgu uygulamasıdır. Klipleri sıraya dizme, kesme, sesle eşleştirme ve birden çok görüntü katmanını bir araya getirme gibi kurgu işleri için tasarlanmıştır. Tanıtım filmi, kısa video veya daha uzun bir kurgu projesi üzerinde çalışırken kullanılabilir. Proje erken geliştirme aşamasındadır; codec ve dosya uyumluluğunu kendi malzemenle kontrol etmek gerekir.",
+      "license": "MIT OR Apache-2.0",
+      "guide": "Mac’te DMG’yi açıp FilmCraft uygulamasını Applications klasörüne taşı. Windows’ta MSI kurulumunu çalıştır. Mac paketi Intel ve Apple Silicon içindir; Windows paketi x64 içindir. Program Ankh’tan bağımsız açılır ve kendi dosya/ayarlarını kullanır. Ek hesap, font, medya, eklenti veya çevrimiçi hizmet gerektiren işlevler ayrıca kurulum isteyebilir. Bu projeler erken geliştirme aşamasındadır; ilk kullanımdan önce örnek dosyayla dene ve özgün belgelerini koru. Arşivlenen paket değiştirilmeden alınmıştır; Ankh tarafından yeniden derlenmemiştir.",
+      "upstream": "storytold/filmcraft",
+      "releaseUrl": "https://github.com/rhecanyx/ankh-programs/releases/tag/filmcraft-v0.21.1",
+      "assets": [
+        {
+          "platform": "darwin",
+          "arch": "universal",
+          "name": "filmcraft-0.21.1-macos-universal.dmg",
+          "url": "https://github.com/rhecanyx/ankh-programs/releases/download/filmcraft-v0.21.1/filmcraft-0.21.1-macos-universal.dmg",
+          "size": 133997691,
+          "sha256": "9863884af2e4cb3ef357d5ddd373f62c624d62f8fec9f31d09a136b243d533c3"
+        },
+        {
+          "platform": "win32",
+          "arch": "x64",
+          "name": "filmcraft-0.21.1-windows-x64.msi",
+          "url": "https://github.com/rhecanyx/ankh-programs/releases/download/filmcraft-v0.21.1/filmcraft-0.21.1-windows-x64.msi",
+          "size": 100470784,
+          "sha256": "a20b6717396d9cac5393b099df5d7d8067358a57dfed77cbbc69edc7eff36f67"
+        }
+      ]
+    },
+    {
+      "id": "wordcraft",
+      "name": "WordCraft",
+      "version": "0.20.2",
+      "description": "Metin belgeleri hazırlamak ve düzenlemek için açık kaynaklı kelime işlemcidir. Şerit menü, stiller, tablolar, değişiklik izleme, başvurular ve adres mektup birleştirme gibi belge iş akışları sunar. DOCX dosyalarını okuyup yazabilir. Mektup, rapor ve benzeri belgeler için kullanılabilir; karmaşık Word belgelerinde sayfa düzeni, font ve özel özellik uyumluluğunu teslimden önce kontrol etmek gerekir.",
+      "license": "MIT OR Apache-2.0",
+      "guide": "Mac’te DMG’yi açıp WordCraft uygulamasını Applications klasörüne taşı. Windows’ta MSI kurulumunu çalıştır. Mac paketi Intel ve Apple Silicon içindir; Windows paketi x64 içindir. Program Ankh’tan bağımsız açılır ve kendi dosya/ayarlarını kullanır. Ek hesap, font, medya, eklenti veya çevrimiçi hizmet gerektiren işlevler ayrıca kurulum isteyebilir. Bu projeler erken geliştirme aşamasındadır; ilk kullanımdan önce örnek dosyayla dene ve özgün belgelerini koru. Arşivlenen paket değiştirilmeden alınmıştır; Ankh tarafından yeniden derlenmemiştir.",
+      "upstream": "storytold/wordcraft",
+      "releaseUrl": "https://github.com/rhecanyx/ankh-programs/releases/tag/wordcraft-v0.20.2",
+      "assets": [
+        {
+          "platform": "darwin",
+          "arch": "universal",
+          "name": "wordcraft-0.20.2-macos-universal.dmg",
+          "url": "https://github.com/rhecanyx/ankh-programs/releases/download/wordcraft-v0.20.2/wordcraft-0.20.2-macos-universal.dmg",
+          "size": 346013201,
+          "sha256": "51e4acf47bb1bf7e52dddb92daab16624b34a36ffbd474a85c43243f9a907362"
+        },
+        {
+          "platform": "win32",
+          "arch": "x64",
+          "name": "wordcraft-0.20.2-windows-x64.msi",
+          "url": "https://github.com/rhecanyx/ankh-programs/releases/download/wordcraft-v0.20.2/wordcraft-0.20.2-windows-x64.msi",
+          "size": 133136384,
+          "sha256": "bd3a4cb44923aa285b61489fe14d70a2070bdbb08b4dd556e4e266c08f26df61"
         }
       ]
     }
