@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-07T20:00:42.084Z",
+  "updatedAt": "2026-12-08T18:46:09.608Z",
   "programs": [
     {
       "id": "ghidra",
@@ -27,34 +27,6 @@
           "url": "https://github.com/rhecanyx/ankh-programs/releases/download/ghidra-v12.2.0/ghidra_12.2_PUBLIC_20261016.zip",
           "size": 569712708,
           "sha256": "2c2cd776db3c1f6a097ba418922378ac3649cadd5e844a6f5f088ae628a7be67"
-        }
-      ]
-    },
-    {
-      "id": "voicestudio",
-      "name": "VoiceStudio",
-      "version": "0.5.8",
-      "description": "Yerel yapay zekâ ses stüdyosudur. Metni seslendirme, izinli ses örneğinden ses klonlama, ses tasarlama, konuşmayı yazıya çevirme ve video dublajı gibi işler sunar. Ses işleme kendi bilgisayarında yapılır; hız seçilen modele, belleğe ve ekran kartına bağlıdır. Model ağırlıkları uygulama paketinden ayrı indirilir ve farklı lisanslara tabi olabilir. Ankh yalnız özgün kurulum dosyasını indirir; ses işleme veya model kurulumu yapmaz.",
-      "guide": "Apple Silicon Mac: macOS 13.3 veya üzeri gerekir; DMG’yi açıp VoiceStudio’yu Applications’a taşı. Intel Mac’te yerel yapay zekâ arka ucu desteklenmediğinden bu arşivde Intel paketi yoktur. Windows: Windows 10/11 x64 EXE kurulumunu çalıştır. Yaklaşık 10 GB boş alan ayır; bazı modeller daha fazla yer ve bellek ister. İlk açılış internetle Python ortamını, FFmpeg’i ve modelleri hazırlar; paketli sürüm için bunları elle kurman gerekmez. NVIDIA GPU isteğe bağlıdır; CPU ile daha yavaş çalışabilir. Bazı modeller ayrı hesap veya erişim onayı isteyebilir. Yalnız kullanma iznin olan sesleri klonla. Kaynak kod AGPL-3.0; model/çıktı hakları ayrıca değerlendirilir.",
-      "license": "AGPL-3.0",
-      "upstream": "debpalash/VoiceStudio",
-      "releaseUrl": "https://github.com/rhecanyx/ankh-programs/releases/tag/voicestudio-v0.5.8",
-      "assets": [
-        {
-          "platform": "darwin",
-          "arch": "arm64",
-          "name": "VoiceStudio-0.5.8-mac-arm64.dmg",
-          "url": "https://github.com/rhecanyx/ankh-programs/releases/download/voicestudio-v0.5.8/VoiceStudio-0.5.8-mac-arm64.dmg",
-          "size": 284723682,
-          "sha256": "378db9d7bf71a69a227b0f442d40acfe957a09d1a8ce17566059b235b8ed209e"
-        },
-        {
-          "platform": "win32",
-          "arch": "x64",
-          "name": "VoiceStudio-0.5.8-win-x64.exe",
-          "url": "https://github.com/rhecanyx/ankh-programs/releases/download/voicestudio-v0.5.8/VoiceStudio-0.5.8-win-x64.exe",
-          "size": 232785545,
-          "sha256": "11238cb8b08ea38b9b4e8e3050cd950ee2a2d3af1856d54e5ce6fb877444ad34"
         }
       ]
     },
@@ -419,6 +391,34 @@
           "url": "https://github.com/rhecanyx/ankh-programs/releases/download/wordcraft-v0.20.2/wordcraft-0.20.2-windows-x64.msi",
           "size": 133136384,
           "sha256": "bd3a4cb44923aa285b61489fe14d70a2070bdbb08b4dd556e4e266c08f26df61"
+        }
+      ]
+    },
+    {
+      "id": "voicestudio",
+      "name": "VoiceStudio",
+      "version": "0.5.10",
+      "description": "Yerel yapay zekâ ses stüdyosudur. Metni seslendirme, izinli ses örneğinden ses klonlama, ses tasarlama, konuşmayı yazıya çevirme ve video dublajı gibi işler sunar. Ses işleme kendi bilgisayarında yapılır; hız seçilen modele, belleğe ve ekran kartına bağlıdır. Model ağırlıkları uygulama paketinden ayrı indirilir ve farklı lisanslara tabi olabilir. Ankh yalnız özgün kurulum dosyasını indirir; ses işleme veya model kurulumu yapmaz.",
+      "guide": "Apple Silicon Mac: macOS 13.3 veya üzeri gerekir; DMG’yi açıp VoiceStudio’yu Applications’a taşı. Intel Mac’te yerel yapay zekâ arka ucu desteklenmediğinden bu arşivde Intel paketi yoktur. Windows: Windows 10/11 x64 EXE kurulumunu çalıştır. Yaklaşık 10 GB boş alan ayır; bazı modeller daha fazla yer ve bellek ister. İlk açılış internetle Python ortamını, FFmpeg’i ve modelleri hazırlar; paketli sürüm için bunları elle kurman gerekmez. NVIDIA GPU isteğe bağlıdır; CPU ile daha yavaş çalışabilir. Bazı modeller ayrı hesap veya erişim onayı isteyebilir. Yalnız kullanma iznin olan sesleri klonla. Kaynak kod AGPL-3.0; model/çıktı hakları ayrıca değerlendirilir.",
+      "license": "AGPL-3.0",
+      "upstream": "debpalash/VoiceStudio",
+      "releaseUrl": "https://github.com/rhecanyx/ankh-programs/releases/tag/voicestudio-v0.5.10",
+      "assets": [
+        {
+          "platform": "darwin",
+          "arch": "arm64",
+          "name": "VoiceStudio-0.5.10-mac-arm64.dmg",
+          "url": "https://github.com/rhecanyx/ankh-programs/releases/download/voicestudio-v0.5.10/VoiceStudio-0.5.10-mac-arm64.dmg",
+          "size": 185212583,
+          "sha256": "518f95d17f6a6373d6829b0cfe22cc964c5350cd41793ff056d74acaf22863e2"
+        },
+        {
+          "platform": "win32",
+          "arch": "x64",
+          "name": "VoiceStudio-0.5.10-win-x64.exe",
+          "url": "https://github.com/rhecanyx/ankh-programs/releases/download/voicestudio-v0.5.10/VoiceStudio-0.5.10-win-x64.exe",
+          "size": 159508655,
+          "sha256": "8d4233e91e7b96f301ceee94bb004ed87a54fe99aa4e41fadcab056de77399a7"
         }
       ]
     }
