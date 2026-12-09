@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-08T18:46:09.608Z",
+  "updatedAt": "2026-12-09T21:24:22.566Z",
   "programs": [
     {
       "id": "ghidra",
@@ -283,34 +283,6 @@
       ]
     },
     {
-      "id": "photocraft",
-      "name": "PhotoCraft",
-      "version": "0.24.3",
-      "description": "Fotoğraf ve piksel tabanlı görseller üzerinde çalışmak için açık kaynaklı masaüstü düzenleyicisidir. Katmanlar, maskeler, seçimler, düzenleme panelleri ve filtrelerle bir görselin farklı bölümlerini ayrı ayrı işleyebilirsin. Fotoğraf rötuşu, sosyal medya görseli ve birden çok görseli birleştirme gibi işler için uygundur. Photoshop benzeri bir çalışma düzeni sunar; bu, Photoshop’un kendisi olduğu veya tüm dosyaları/eklentileri eksiksiz desteklediği anlamına gelmez.",
-      "license": "MIT OR Apache-2.0",
-      "guide": "Mac’te DMG’yi açıp PhotoCraft uygulamasını Applications klasörüne taşı. Windows’ta MSI kurulumunu çalıştır. Mac paketi Intel ve Apple Silicon içindir; Windows paketi x64 içindir. Program Ankh’tan bağımsız açılır ve kendi dosya/ayarlarını kullanır. Ek hesap, font, medya, eklenti veya çevrimiçi hizmet gerektiren işlevler ayrıca kurulum isteyebilir. Bu projeler erken geliştirme aşamasındadır; ilk kullanımdan önce örnek dosyayla dene ve özgün belgelerini koru. Arşivlenen paket değiştirilmeden alınmıştır; Ankh tarafından yeniden derlenmemiştir.",
-      "upstream": "storytold/photocraft",
-      "releaseUrl": "https://github.com/rhecanyx/ankh-programs/releases/tag/photocraft-v0.24.3",
-      "assets": [
-        {
-          "platform": "darwin",
-          "arch": "universal",
-          "name": "photocraft-0.24.3-macos-universal.dmg",
-          "url": "https://github.com/rhecanyx/ankh-programs/releases/download/photocraft-v0.24.3/photocraft-0.24.3-macos-universal.dmg",
-          "size": 398472545,
-          "sha256": "d6da628a26a35c45874c2591ec8c32beb9c790190618b09cc8a9f73d5d196853"
-        },
-        {
-          "platform": "win32",
-          "arch": "x64",
-          "name": "photocraft-0.24.3-windows-x64.msi",
-          "url": "https://github.com/rhecanyx/ankh-programs/releases/download/photocraft-v0.24.3/photocraft-0.24.3-windows-x64.msi",
-          "size": 164851712,
-          "sha256": "26fb49f33dab1f8bd148f774aa18f42f5dd59561c99966dd3e0972b34fa1368b"
-        }
-      ]
-    },
-    {
       "id": "vectorcraft",
       "name": "VectorCraft",
       "version": "0.25.3",
@@ -367,58 +339,86 @@
       ]
     },
     {
-      "id": "wordcraft",
-      "name": "WordCraft",
-      "version": "0.20.2",
-      "description": "Metin belgeleri hazırlamak ve düzenlemek için açık kaynaklı kelime işlemcidir. Şerit menü, stiller, tablolar, değişiklik izleme, başvurular ve adres mektup birleştirme gibi belge iş akışları sunar. DOCX dosyalarını okuyup yazabilir. Mektup, rapor ve benzeri belgeler için kullanılabilir; karmaşık Word belgelerinde sayfa düzeni, font ve özel özellik uyumluluğunu teslimden önce kontrol etmek gerekir.",
+      "id": "photocraft",
+      "name": "PhotoCraft",
+      "version": "0.24.4",
+      "description": "Fotoğraf ve piksel tabanlı görseller üzerinde çalışmak için açık kaynaklı masaüstü düzenleyicisidir. Katmanlar, maskeler, seçimler, düzenleme panelleri ve filtrelerle bir görselin farklı bölümlerini ayrı ayrı işleyebilirsin. Fotoğraf rötuşu, sosyal medya görseli ve birden çok görseli birleştirme gibi işler için uygundur. Photoshop benzeri bir çalışma düzeni sunar; bu, Photoshop’un kendisi olduğu veya tüm dosyaları/eklentileri eksiksiz desteklediği anlamına gelmez.",
       "license": "MIT OR Apache-2.0",
-      "guide": "Mac’te DMG’yi açıp WordCraft uygulamasını Applications klasörüne taşı. Windows’ta MSI kurulumunu çalıştır. Mac paketi Intel ve Apple Silicon içindir; Windows paketi x64 içindir. Program Ankh’tan bağımsız açılır ve kendi dosya/ayarlarını kullanır. Ek hesap, font, medya, eklenti veya çevrimiçi hizmet gerektiren işlevler ayrıca kurulum isteyebilir. Bu projeler erken geliştirme aşamasındadır; ilk kullanımdan önce örnek dosyayla dene ve özgün belgelerini koru. Arşivlenen paket değiştirilmeden alınmıştır; Ankh tarafından yeniden derlenmemiştir.",
-      "upstream": "storytold/wordcraft",
-      "releaseUrl": "https://github.com/rhecanyx/ankh-programs/releases/tag/wordcraft-v0.20.2",
+      "guide": "Mac’te DMG’yi açıp PhotoCraft uygulamasını Applications klasörüne taşı. Windows’ta MSI kurulumunu çalıştır. Mac paketi Intel ve Apple Silicon içindir; Windows paketi x64 içindir. Program Ankh’tan bağımsız açılır ve kendi dosya/ayarlarını kullanır. Ek hesap, font, medya, eklenti veya çevrimiçi hizmet gerektiren işlevler ayrıca kurulum isteyebilir. Bu projeler erken geliştirme aşamasındadır; ilk kullanımdan önce örnek dosyayla dene ve özgün belgelerini koru. Arşivlenen paket değiştirilmeden alınmıştır; Ankh tarafından yeniden derlenmemiştir.",
+      "upstream": "storytold/photocraft",
+      "releaseUrl": "https://github.com/rhecanyx/ankh-programs/releases/tag/photocraft-v0.24.4",
       "assets": [
         {
           "platform": "darwin",
           "arch": "universal",
-          "name": "wordcraft-0.20.2-macos-universal.dmg",
-          "url": "https://github.com/rhecanyx/ankh-programs/releases/download/wordcraft-v0.20.2/wordcraft-0.20.2-macos-universal.dmg",
-          "size": 346013201,
-          "sha256": "51e4acf47bb1bf7e52dddb92daab16624b34a36ffbd474a85c43243f9a907362"
+          "name": "photocraft-0.24.4-macos-universal.dmg",
+          "url": "https://github.com/rhecanyx/ankh-programs/releases/download/photocraft-v0.24.4/photocraft-0.24.4-macos-universal.dmg",
+          "size": 405325922,
+          "sha256": "32b91f22983d69f8e74eaa7c5545bb5ebd5568cbb9ac24fb114b7876b54c93e6"
         },
         {
           "platform": "win32",
           "arch": "x64",
-          "name": "wordcraft-0.20.2-windows-x64.msi",
-          "url": "https://github.com/rhecanyx/ankh-programs/releases/download/wordcraft-v0.20.2/wordcraft-0.20.2-windows-x64.msi",
-          "size": 133136384,
-          "sha256": "bd3a4cb44923aa285b61489fe14d70a2070bdbb08b4dd556e4e266c08f26df61"
+          "name": "photocraft-0.24.4-windows-x64.msi",
+          "url": "https://github.com/rhecanyx/ankh-programs/releases/download/photocraft-v0.24.4/photocraft-0.24.4-windows-x64.msi",
+          "size": 168308736,
+          "sha256": "fcb923fdb0d8678e0ffad670a42fe47d35468454071970200c936b928476d289"
+        }
+      ]
+    },
+    {
+      "id": "wordcraft",
+      "name": "WordCraft",
+      "version": "0.21.0",
+      "description": "Metin belgeleri hazırlamak ve düzenlemek için açık kaynaklı kelime işlemcidir. Şerit menü, stiller, tablolar, değişiklik izleme, başvurular ve adres mektup birleştirme gibi belge iş akışları sunar. DOCX dosyalarını okuyup yazabilir. Mektup, rapor ve benzeri belgeler için kullanılabilir; karmaşık Word belgelerinde sayfa düzeni, font ve özel özellik uyumluluğunu teslimden önce kontrol etmek gerekir.",
+      "license": "MIT OR Apache-2.0",
+      "guide": "Mac’te DMG’yi açıp WordCraft uygulamasını Applications klasörüne taşı. Windows’ta MSI kurulumunu çalıştır. Mac paketi Intel ve Apple Silicon içindir; Windows paketi x64 içindir. Program Ankh’tan bağımsız açılır ve kendi dosya/ayarlarını kullanır. Ek hesap, font, medya, eklenti veya çevrimiçi hizmet gerektiren işlevler ayrıca kurulum isteyebilir. Bu projeler erken geliştirme aşamasındadır; ilk kullanımdan önce örnek dosyayla dene ve özgün belgelerini koru. Arşivlenen paket değiştirilmeden alınmıştır; Ankh tarafından yeniden derlenmemiştir.",
+      "upstream": "storytold/wordcraft",
+      "releaseUrl": "https://github.com/rhecanyx/ankh-programs/releases/tag/wordcraft-v0.21.0",
+      "assets": [
+        {
+          "platform": "darwin",
+          "arch": "universal",
+          "name": "wordcraft-0.21.0-macos-universal.dmg",
+          "url": "https://github.com/rhecanyx/ankh-programs/releases/download/wordcraft-v0.21.0/wordcraft-0.21.0-macos-universal.dmg",
+          "size": 352929542,
+          "sha256": "e08639baa1e45eed3341e4a91bab37e76b5cfbc259dd856bf2881a0264823cfa"
+        },
+        {
+          "platform": "win32",
+          "arch": "x64",
+          "name": "wordcraft-0.21.0-windows-x64.msi",
+          "url": "https://github.com/rhecanyx/ankh-programs/releases/download/wordcraft-v0.21.0/wordcraft-0.21.0-windows-x64.msi",
+          "size": 136224768,
+          "sha256": "7736487f2704b2ca9e6e30d48e6173a59c70d49c5e60fbbdbf9b34e2e400ed51"
         }
       ]
     },
     {
       "id": "voicestudio",
       "name": "VoiceStudio",
-      "version": "0.5.10",
+      "version": "0.6.0",
       "description": "Yerel yapay zekâ ses stüdyosudur. Metni seslendirme, izinli ses örneğinden ses klonlama, ses tasarlama, konuşmayı yazıya çevirme ve video dublajı gibi işler sunar. Ses işleme kendi bilgisayarında yapılır; hız seçilen modele, belleğe ve ekran kartına bağlıdır. Model ağırlıkları uygulama paketinden ayrı indirilir ve farklı lisanslara tabi olabilir. Ankh yalnız özgün kurulum dosyasını indirir; ses işleme veya model kurulumu yapmaz.",
       "guide": "Apple Silicon Mac: macOS 13.3 veya üzeri gerekir; DMG’yi açıp VoiceStudio’yu Applications’a taşı. Intel Mac’te yerel yapay zekâ arka ucu desteklenmediğinden bu arşivde Intel paketi yoktur. Windows: Windows 10/11 x64 EXE kurulumunu çalıştır. Yaklaşık 10 GB boş alan ayır; bazı modeller daha fazla yer ve bellek ister. İlk açılış internetle Python ortamını, FFmpeg’i ve modelleri hazırlar; paketli sürüm için bunları elle kurman gerekmez. NVIDIA GPU isteğe bağlıdır; CPU ile daha yavaş çalışabilir. Bazı modeller ayrı hesap veya erişim onayı isteyebilir. Yalnız kullanma iznin olan sesleri klonla. Kaynak kod AGPL-3.0; model/çıktı hakları ayrıca değerlendirilir.",
       "license": "AGPL-3.0",
       "upstream": "debpalash/VoiceStudio",
-      "releaseUrl": "https://github.com/rhecanyx/ankh-programs/releases/tag/voicestudio-v0.5.10",
+      "releaseUrl": "https://github.com/rhecanyx/ankh-programs/releases/tag/voicestudio-v0.6.0",
       "assets": [
         {
           "platform": "darwin",
           "arch": "arm64",
-          "name": "VoiceStudio-0.5.10-mac-arm64.dmg",
-          "url": "https://github.com/rhecanyx/ankh-programs/releases/download/voicestudio-v0.5.10/VoiceStudio-0.5.10-mac-arm64.dmg",
-          "size": 185212583,
-          "sha256": "518f95d17f6a6373d6829b0cfe22cc964c5350cd41793ff056d74acaf22863e2"
+          "name": "VoiceStudio-0.6.0-mac-arm64.dmg",
+          "url": "https://github.com/rhecanyx/ankh-programs/releases/download/voicestudio-v0.6.0/VoiceStudio-0.6.0-mac-arm64.dmg",
+          "size": 185274257,
+          "sha256": "9c5fd9e0fd53a7009f85e052fde6e9cb013494b2c73bb96f698ff38f45c039a7"
         },
         {
           "platform": "win32",
           "arch": "x64",
-          "name": "VoiceStudio-0.5.10-win-x64.exe",
-          "url": "https://github.com/rhecanyx/ankh-programs/releases/download/voicestudio-v0.5.10/VoiceStudio-0.5.10-win-x64.exe",
-          "size": 159508655,
-          "sha256": "8d4233e91e7b96f301ceee94bb004ed87a54fe99aa4e41fadcab056de77399a7"
+          "name": "VoiceStudio-0.6.0-win-x64.exe",
+          "url": "https://github.com/rhecanyx/ankh-programs/releases/download/voicestudio-v0.6.0/VoiceStudio-0.6.0-win-x64.exe",
+          "size": 159602139,
+          "sha256": "72051699ef31298fcd46ec36555875c4612c3c8fd86c410234231374c9bb86ec"
         }
       ]
     }
