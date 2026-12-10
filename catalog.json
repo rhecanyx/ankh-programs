@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-09T21:24:22.566Z",
+  "updatedAt": "2026-12-10T23:07:21.309Z",
   "programs": [
     {
       "id": "ghidra",
@@ -339,34 +339,6 @@
       ]
     },
     {
-      "id": "photocraft",
-      "name": "PhotoCraft",
-      "version": "0.24.4",
-      "description": "Fotoğraf ve piksel tabanlı görseller üzerinde çalışmak için açık kaynaklı masaüstü düzenleyicisidir. Katmanlar, maskeler, seçimler, düzenleme panelleri ve filtrelerle bir görselin farklı bölümlerini ayrı ayrı işleyebilirsin. Fotoğraf rötuşu, sosyal medya görseli ve birden çok görseli birleştirme gibi işler için uygundur. Photoshop benzeri bir çalışma düzeni sunar; bu, Photoshop’un kendisi olduğu veya tüm dosyaları/eklentileri eksiksiz desteklediği anlamına gelmez.",
-      "license": "MIT OR Apache-2.0",
-      "guide": "Mac’te DMG’yi açıp PhotoCraft uygulamasını Applications klasörüne taşı. Windows’ta MSI kurulumunu çalıştır. Mac paketi Intel ve Apple Silicon içindir; Windows paketi x64 içindir. Program Ankh’tan bağımsız açılır ve kendi dosya/ayarlarını kullanır. Ek hesap, font, medya, eklenti veya çevrimiçi hizmet gerektiren işlevler ayrıca kurulum isteyebilir. Bu projeler erken geliştirme aşamasındadır; ilk kullanımdan önce örnek dosyayla dene ve özgün belgelerini koru. Arşivlenen paket değiştirilmeden alınmıştır; Ankh tarafından yeniden derlenmemiştir.",
-      "upstream": "storytold/photocraft",
-      "releaseUrl": "https://github.com/rhecanyx/ankh-programs/releases/tag/photocraft-v0.24.4",
-      "assets": [
-        {
-          "platform": "darwin",
-          "arch": "universal",
-          "name": "photocraft-0.24.4-macos-universal.dmg",
-          "url": "https://github.com/rhecanyx/ankh-programs/releases/download/photocraft-v0.24.4/photocraft-0.24.4-macos-universal.dmg",
-          "size": 405325922,
-          "sha256": "32b91f22983d69f8e74eaa7c5545bb5ebd5568cbb9ac24fb114b7876b54c93e6"
-        },
-        {
-          "platform": "win32",
-          "arch": "x64",
-          "name": "photocraft-0.24.4-windows-x64.msi",
-          "url": "https://github.com/rhecanyx/ankh-programs/releases/download/photocraft-v0.24.4/photocraft-0.24.4-windows-x64.msi",
-          "size": 168308736,
-          "sha256": "fcb923fdb0d8678e0ffad670a42fe47d35468454071970200c936b928476d289"
-        }
-      ]
-    },
-    {
       "id": "wordcraft",
       "name": "WordCraft",
       "version": "0.21.0",
@@ -419,6 +391,34 @@
           "url": "https://github.com/rhecanyx/ankh-programs/releases/download/voicestudio-v0.6.0/VoiceStudio-0.6.0-win-x64.exe",
           "size": 159602139,
           "sha256": "72051699ef31298fcd46ec36555875c4612c3c8fd86c410234231374c9bb86ec"
+        }
+      ]
+    },
+    {
+      "id": "photocraft",
+      "name": "PhotoCraft",
+      "version": "0.24.6",
+      "description": "Fotoğraf ve piksel tabanlı görseller üzerinde çalışmak için açık kaynaklı masaüstü düzenleyicisidir. Katmanlar, maskeler, seçimler, düzenleme panelleri ve filtrelerle bir görselin farklı bölümlerini ayrı ayrı işleyebilirsin. Fotoğraf rötuşu, sosyal medya görseli ve birden çok görseli birleştirme gibi işler için uygundur. Photoshop benzeri bir çalışma düzeni sunar; bu, Photoshop’un kendisi olduğu veya tüm dosyaları/eklentileri eksiksiz desteklediği anlamına gelmez.",
+      "license": "MIT OR Apache-2.0",
+      "guide": "Mac’te DMG’yi açıp PhotoCraft uygulamasını Applications klasörüne taşı. Windows’ta MSI kurulumunu çalıştır. Mac paketi Intel ve Apple Silicon içindir; Windows paketi x64 içindir. Program Ankh’tan bağımsız açılır ve kendi dosya/ayarlarını kullanır. Ek hesap, font, medya, eklenti veya çevrimiçi hizmet gerektiren işlevler ayrıca kurulum isteyebilir. Bu projeler erken geliştirme aşamasındadır; ilk kullanımdan önce örnek dosyayla dene ve özgün belgelerini koru. Arşivlenen paket değiştirilmeden alınmıştır; Ankh tarafından yeniden derlenmemiştir.",
+      "upstream": "storytold/photocraft",
+      "releaseUrl": "https://github.com/rhecanyx/ankh-programs/releases/tag/photocraft-v0.24.6",
+      "assets": [
+        {
+          "platform": "darwin",
+          "arch": "universal",
+          "name": "photocraft-0.24.6-macos-universal.dmg",
+          "url": "https://github.com/rhecanyx/ankh-programs/releases/download/photocraft-v0.24.6/photocraft-0.24.6-macos-universal.dmg",
+          "size": 412383061,
+          "sha256": "27374a348493300059273cac4b8f62ddc2d732b946b90bec42820eb6f80f2117"
+        },
+        {
+          "platform": "win32",
+          "arch": "x64",
+          "name": "photocraft-0.24.6-windows-x64.msi",
+          "url": "https://github.com/rhecanyx/ankh-programs/releases/download/photocraft-v0.24.6/photocraft-0.24.6-windows-x64.msi",
+          "size": 171552768,
+          "sha256": "9a0b652b1088ef3a6f1b3fcea9db8c91bb4d6c5fa9e8a688c9e87dcbd150653d"
         }
       ]
     }
