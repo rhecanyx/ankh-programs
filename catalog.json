@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-15T02:10:18.684Z",
+  "updatedAt": "2026-12-16T17:27:56.313Z",
   "programs": [
     {
       "id": "ghidra",
@@ -227,34 +227,6 @@
       ]
     },
     {
-      "id": "figcraft",
-      "name": "FigCraft",
-      "version": "0.20.0",
-      "description": "Arayüz ve ekran tasarımı hazırlamak için geliştirilen yerel tasarım uygulamasıdır. Araç çubuğu, katman paneli ve tasarım özellikleriyle ekran öğelerini bir belge üzerinde düzenlemeye yöneliktir. Web sitesi veya uygulama ekranlarının görsel taslaklarını oluşturmak için değerlendirilebilir. Yerel belgelerle çevrimdışı çalışmayı hedefler; Ankh’taki ortak notlar sistemiyle bağlı değildir ve Figma’nın bulut özelliklerini otomatik olarak sağlamaz.",
-      "license": "MIT OR Apache-2.0",
-      "guide": "Mac’te DMG’yi açıp FigCraft uygulamasını Applications klasörüne taşı. Windows’ta MSI kurulumunu çalıştır. Mac paketi Intel ve Apple Silicon içindir; Windows paketi x64 içindir. Program Ankh’tan bağımsız açılır ve kendi dosya/ayarlarını kullanır. Ek hesap, font, medya, eklenti veya çevrimiçi hizmet gerektiren işlevler ayrıca kurulum isteyebilir. Bu projeler erken geliştirme aşamasındadır; ilk kullanımdan önce örnek dosyayla dene ve özgün belgelerini koru. Arşivlenen paket değiştirilmeden alınmıştır; Ankh tarafından yeniden derlenmemiştir.",
-      "upstream": "storytold/figcraft",
-      "releaseUrl": "https://github.com/rhecanyx/ankh-programs/releases/tag/figcraft-v0.20.0",
-      "assets": [
-        {
-          "platform": "darwin",
-          "arch": "universal",
-          "name": "figcraft-0.20.0-macos-universal.dmg",
-          "url": "https://github.com/rhecanyx/ankh-programs/releases/download/figcraft-v0.20.0/figcraft-0.20.0-macos-universal.dmg",
-          "size": 253097970,
-          "sha256": "862249c3c6b1a814bd901e6d57275029324b84aa10175e4ed9b040e75d73887e"
-        },
-        {
-          "platform": "win32",
-          "arch": "x64",
-          "name": "figcraft-0.20.0-windows-x64.msi",
-          "url": "https://github.com/rhecanyx/ankh-programs/releases/download/figcraft-v0.20.0/figcraft-0.20.0-windows-x64.msi",
-          "size": 101314560,
-          "sha256": "09ea984a5fb1d385beba553af9852af3b1f6d632bc5dee92c809cc3c768316b7"
-        }
-      ]
-    },
-    {
       "id": "vectorcraft",
       "name": "VectorCraft",
       "version": "0.25.3",
@@ -419,6 +391,34 @@
           "url": "https://github.com/rhecanyx/ankh-programs/releases/download/lightcraft-v0.23.0/lightcraft-0.23.0-windows-x64.msi",
           "size": 127336448,
           "sha256": "267cc12d5d7f6249bd26d47d7a6425d8b1b2d09fd5a152c11d8b06aac686e0da"
+        }
+      ]
+    },
+    {
+      "id": "figcraft",
+      "name": "FigCraft",
+      "version": "0.21.0",
+      "description": "Arayüz ve ekran tasarımı hazırlamak için geliştirilen yerel tasarım uygulamasıdır. Araç çubuğu, katman paneli ve tasarım özellikleriyle ekran öğelerini bir belge üzerinde düzenlemeye yöneliktir. Web sitesi veya uygulama ekranlarının görsel taslaklarını oluşturmak için değerlendirilebilir. Yerel belgelerle çevrimdışı çalışmayı hedefler; Ankh’taki ortak notlar sistemiyle bağlı değildir ve Figma’nın bulut özelliklerini otomatik olarak sağlamaz.",
+      "license": "MIT OR Apache-2.0",
+      "guide": "Mac’te DMG’yi açıp FigCraft uygulamasını Applications klasörüne taşı. Windows’ta MSI kurulumunu çalıştır. Mac paketi Intel ve Apple Silicon içindir; Windows paketi x64 içindir. Program Ankh’tan bağımsız açılır ve kendi dosya/ayarlarını kullanır. Ek hesap, font, medya, eklenti veya çevrimiçi hizmet gerektiren işlevler ayrıca kurulum isteyebilir. Bu projeler erken geliştirme aşamasındadır; ilk kullanımdan önce örnek dosyayla dene ve özgün belgelerini koru. Arşivlenen paket değiştirilmeden alınmıştır; Ankh tarafından yeniden derlenmemiştir.",
+      "upstream": "storytold/figcraft",
+      "releaseUrl": "https://github.com/rhecanyx/ankh-programs/releases/tag/figcraft-v0.21.0",
+      "assets": [
+        {
+          "platform": "darwin",
+          "arch": "universal",
+          "name": "figcraft-0.21.0-macos-universal.dmg",
+          "url": "https://github.com/rhecanyx/ankh-programs/releases/download/figcraft-v0.21.0/figcraft-0.21.0-macos-universal.dmg",
+          "size": 289009111,
+          "sha256": "54dc8c49ae2e1231790d39db819ff59cfec293ee71fae25098b61b2ff1ee4fd4"
+        },
+        {
+          "platform": "win32",
+          "arch": "x64",
+          "name": "figcraft-0.21.0-windows-x64.msi",
+          "url": "https://github.com/rhecanyx/ankh-programs/releases/download/figcraft-v0.21.0/figcraft-0.21.0-windows-x64.msi",
+          "size": 114995200,
+          "sha256": "7bf1e0b98f3bf5708c5dfaef585af6339636428575d1255351f296e03ea04db3"
         }
       ]
     }
