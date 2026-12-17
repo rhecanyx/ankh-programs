@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-16T17:27:56.313Z",
+  "updatedAt": "2026-12-17T13:31:18.717Z",
   "programs": [
     {
       "id": "ghidra",
@@ -143,34 +143,6 @@
       ]
     },
     {
-      "id": "cadcraft",
-      "name": "CadCraft",
-      "version": "0.21.0",
-      "description": "Bilgisayar destekli teknik çizim iş akışlarına yönelik açık kaynaklı CAD uygulamasıdır. Komut satırı, nesne yakalama, katmanlar, ölçülendirme, taramalar, bloklar ve DXF çizimleri gibi yapılarla çalışmayı hedefler. Ölçülü plan ve çizim taslakları için değerlendirilebilir. AutoCAD’in kendisi değildir; dosya biçimi, ölçü birimi ve çizim özelliklerinin senin iş akışınla uyumunu ayrıca kontrol etmelisin.",
-      "license": "MIT OR Apache-2.0",
-      "guide": "Mac’te DMG’yi açıp CadCraft uygulamasını Applications klasörüne taşı. Windows’ta MSI kurulumunu çalıştır. Mac paketi Intel ve Apple Silicon içindir; Windows paketi x64 içindir. Program Ankh’tan bağımsız açılır ve kendi dosya/ayarlarını kullanır. Ek hesap, font, medya, eklenti veya çevrimiçi hizmet gerektiren işlevler ayrıca kurulum isteyebilir. Bu projeler erken geliştirme aşamasındadır; ilk kullanımdan önce örnek dosyayla dene ve özgün belgelerini koru. Arşivlenen paket değiştirilmeden alınmıştır; Ankh tarafından yeniden derlenmemiştir.",
-      "upstream": "storytold/cadcraft",
-      "releaseUrl": "https://github.com/rhecanyx/ankh-programs/releases/tag/cadcraft-v0.21.0",
-      "assets": [
-        {
-          "platform": "darwin",
-          "arch": "universal",
-          "name": "cadcraft-0.21.0-macos-universal.dmg",
-          "url": "https://github.com/rhecanyx/ankh-programs/releases/download/cadcraft-v0.21.0/cadcraft-0.21.0-macos-universal.dmg",
-          "size": 109605795,
-          "sha256": "e5b64321393ae4d2dd3a24c320e57b7d8d4977c0b1b7ec627ee11a4308019c1c"
-        },
-        {
-          "platform": "win32",
-          "arch": "x64",
-          "name": "cadcraft-0.21.0-windows-x64.msi",
-          "url": "https://github.com/rhecanyx/ankh-programs/releases/download/cadcraft-v0.21.0/cadcraft-0.21.0-windows-x64.msi",
-          "size": 71856128,
-          "sha256": "164177a89e6237b848aaf0a10064b33b2f14a28dca6a9ffb277bb7aaa8792d92"
-        }
-      ]
-    },
-    {
       "id": "gridcraft",
       "name": "GridCraft",
       "version": "0.20.0",
@@ -223,34 +195,6 @@
           "url": "https://github.com/rhecanyx/ankh-programs/releases/download/pdfcraft-v0.23.2/pdfcraft-0.23.2-windows-x64.msi",
           "size": 129761280,
           "sha256": "3cef8bbf778e67c9f923d23ab8d63ca394c1fc2314bdb51a83d9248154b62512"
-        }
-      ]
-    },
-    {
-      "id": "vectorcraft",
-      "name": "VectorCraft",
-      "version": "0.25.3",
-      "description": "Vektör tabanlı illüstrasyon ve çizim hazırlamaya yönelik açık kaynaklı uygulamadır. Piksel fotoğrafı boyamak yerine çizgi, eğri, şekil ve yollarla çalışmak isteyenler için tasarlanmıştır. Logo taslakları, ikonlar, teknik olmayan diyagramlar ve farklı boyutlarda kullanılacak çizimler için değerlendirilebilir. Komut API’si üzerinden otomasyon imkânı da sunar. Bir fotoğraf editörü değildir; kendi belge ve dışa aktarma seçenekleriyle ayrı çalışır.",
-      "license": "MIT OR Apache-2.0",
-      "guide": "Mac’te DMG’yi açıp VectorCraft uygulamasını Applications klasörüne taşı. Windows’ta MSI kurulumunu çalıştır. Mac paketi Intel ve Apple Silicon içindir; Windows paketi x64 içindir. Program Ankh’tan bağımsız açılır ve kendi dosya/ayarlarını kullanır. Ek hesap, font, medya, eklenti veya çevrimiçi hizmet gerektiren işlevler ayrıca kurulum isteyebilir. Bu projeler erken geliştirme aşamasındadır; ilk kullanımdan önce örnek dosyayla dene ve özgün belgelerini koru. Arşivlenen paket değiştirilmeden alınmıştır; Ankh tarafından yeniden derlenmemiştir.",
-      "upstream": "storytold/vectorcraft",
-      "releaseUrl": "https://github.com/rhecanyx/ankh-programs/releases/tag/vectorcraft-v0.25.3",
-      "assets": [
-        {
-          "platform": "darwin",
-          "arch": "universal",
-          "name": "vectorcraft-0.25.3-macos-universal.dmg",
-          "url": "https://github.com/rhecanyx/ankh-programs/releases/download/vectorcraft-v0.25.3/vectorcraft-0.25.3-macos-universal.dmg",
-          "size": 493534741,
-          "sha256": "140024ce2f21ad467207f4d87aa7e815024cfc1e49c3e4ab26d19a942135c6f1"
-        },
-        {
-          "platform": "win32",
-          "arch": "x64",
-          "name": "vectorcraft-0.25.3-windows-x64.msi",
-          "url": "https://github.com/rhecanyx/ankh-programs/releases/download/vectorcraft-v0.25.3/vectorcraft-0.25.3-windows-x64.msi",
-          "size": 204034048,
-          "sha256": "bcc7c222e5cefaeca646ef45b885528e53926fc6247ac27fa47c4dad016b0268"
         }
       ]
     },
@@ -419,6 +363,62 @@
           "url": "https://github.com/rhecanyx/ankh-programs/releases/download/figcraft-v0.21.0/figcraft-0.21.0-windows-x64.msi",
           "size": 114995200,
           "sha256": "7bf1e0b98f3bf5708c5dfaef585af6339636428575d1255351f296e03ea04db3"
+        }
+      ]
+    },
+    {
+      "id": "vectorcraft",
+      "name": "VectorCraft",
+      "version": "0.26.0",
+      "description": "Vektör tabanlı illüstrasyon ve çizim hazırlamaya yönelik açık kaynaklı uygulamadır. Piksel fotoğrafı boyamak yerine çizgi, eğri, şekil ve yollarla çalışmak isteyenler için tasarlanmıştır. Logo taslakları, ikonlar, teknik olmayan diyagramlar ve farklı boyutlarda kullanılacak çizimler için değerlendirilebilir. Komut API’si üzerinden otomasyon imkânı da sunar. Bir fotoğraf editörü değildir; kendi belge ve dışa aktarma seçenekleriyle ayrı çalışır.",
+      "license": "MIT OR Apache-2.0",
+      "guide": "Mac’te DMG’yi açıp VectorCraft uygulamasını Applications klasörüne taşı. Windows’ta MSI kurulumunu çalıştır. Mac paketi Intel ve Apple Silicon içindir; Windows paketi x64 içindir. Program Ankh’tan bağımsız açılır ve kendi dosya/ayarlarını kullanır. Ek hesap, font, medya, eklenti veya çevrimiçi hizmet gerektiren işlevler ayrıca kurulum isteyebilir. Bu projeler erken geliştirme aşamasındadır; ilk kullanımdan önce örnek dosyayla dene ve özgün belgelerini koru. Arşivlenen paket değiştirilmeden alınmıştır; Ankh tarafından yeniden derlenmemiştir.",
+      "upstream": "storytold/vectorcraft",
+      "releaseUrl": "https://github.com/rhecanyx/ankh-programs/releases/tag/vectorcraft-v0.26.0",
+      "assets": [
+        {
+          "platform": "darwin",
+          "arch": "universal",
+          "name": "vectorcraft-0.26.0-macos-universal.dmg",
+          "url": "https://github.com/rhecanyx/ankh-programs/releases/download/vectorcraft-v0.26.0/vectorcraft-0.26.0-macos-universal.dmg",
+          "size": 581198050,
+          "sha256": "45f16c11365922be0c412cbf7203aec4b8730dd5a0d0d83664ed3ad3bd7e44fb"
+        },
+        {
+          "platform": "win32",
+          "arch": "x64",
+          "name": "vectorcraft-0.26.0-windows-x64.msi",
+          "url": "https://github.com/rhecanyx/ankh-programs/releases/download/vectorcraft-v0.26.0/vectorcraft-0.26.0-windows-x64.msi",
+          "size": 224047104,
+          "sha256": "dccad1c102d39ef39214bfb2064b92c4888c574a2c7cbd42023f0a43421dd55e"
+        }
+      ]
+    },
+    {
+      "id": "cadcraft",
+      "name": "CadCraft",
+      "version": "0.22.1",
+      "description": "Bilgisayar destekli teknik çizim iş akışlarına yönelik açık kaynaklı CAD uygulamasıdır. Komut satırı, nesne yakalama, katmanlar, ölçülendirme, taramalar, bloklar ve DXF çizimleri gibi yapılarla çalışmayı hedefler. Ölçülü plan ve çizim taslakları için değerlendirilebilir. AutoCAD’in kendisi değildir; dosya biçimi, ölçü birimi ve çizim özelliklerinin senin iş akışınla uyumunu ayrıca kontrol etmelisin.",
+      "license": "MIT OR Apache-2.0",
+      "guide": "Mac’te DMG’yi açıp CadCraft uygulamasını Applications klasörüne taşı. Windows’ta MSI kurulumunu çalıştır. Mac paketi Intel ve Apple Silicon içindir; Windows paketi x64 içindir. Program Ankh’tan bağımsız açılır ve kendi dosya/ayarlarını kullanır. Ek hesap, font, medya, eklenti veya çevrimiçi hizmet gerektiren işlevler ayrıca kurulum isteyebilir. Bu projeler erken geliştirme aşamasındadır; ilk kullanımdan önce örnek dosyayla dene ve özgün belgelerini koru. Arşivlenen paket değiştirilmeden alınmıştır; Ankh tarafından yeniden derlenmemiştir.",
+      "upstream": "storytold/cadcraft",
+      "releaseUrl": "https://github.com/rhecanyx/ankh-programs/releases/tag/cadcraft-v0.22.1",
+      "assets": [
+        {
+          "platform": "darwin",
+          "arch": "universal",
+          "name": "cadcraft-0.22.1-macos-universal.dmg",
+          "url": "https://github.com/rhecanyx/ankh-programs/releases/download/cadcraft-v0.22.1/cadcraft-0.22.1-macos-universal.dmg",
+          "size": 193694086,
+          "sha256": "eeea2d3e6ca219570e6656661748d8bea122ac07d62076bd07cc61c76c0ca2bf"
+        },
+        {
+          "platform": "win32",
+          "arch": "x64",
+          "name": "cadcraft-0.22.1-windows-x64.msi",
+          "url": "https://github.com/rhecanyx/ankh-programs/releases/download/cadcraft-v0.22.1/cadcraft-0.22.1-windows-x64.msi",
+          "size": 75808768,
+          "sha256": "6ceb264dd7d4161b9a0771c3a7e3fc20be126f97b14da967dccde00d6ea04746"
         }
       ]
     }
