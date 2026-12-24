@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-23T14:00:53.431Z",
+  "updatedAt": "2026-12-24T14:06:48.111Z",
   "programs": [
     {
       "id": "ghidra",
@@ -167,34 +167,6 @@
           "url": "https://github.com/rhecanyx/ankh-programs/releases/download/filmcraft-v0.21.1/filmcraft-0.21.1-windows-x64.msi",
           "size": 100470784,
           "sha256": "a20b6717396d9cac5393b099df5d7d8067358a57dfed77cbbc69edc7eff36f67"
-        }
-      ]
-    },
-    {
-      "id": "wordcraft",
-      "name": "WordCraft",
-      "version": "0.21.0",
-      "description": "Metin belgeleri hazırlamak ve düzenlemek için açık kaynaklı kelime işlemcidir. Şerit menü, stiller, tablolar, değişiklik izleme, başvurular ve adres mektup birleştirme gibi belge iş akışları sunar. DOCX dosyalarını okuyup yazabilir. Mektup, rapor ve benzeri belgeler için kullanılabilir; karmaşık Word belgelerinde sayfa düzeni, font ve özel özellik uyumluluğunu teslimden önce kontrol etmek gerekir.",
-      "license": "MIT OR Apache-2.0",
-      "guide": "Mac’te DMG’yi açıp WordCraft uygulamasını Applications klasörüne taşı. Windows’ta MSI kurulumunu çalıştır. Mac paketi Intel ve Apple Silicon içindir; Windows paketi x64 içindir. Program Ankh’tan bağımsız açılır ve kendi dosya/ayarlarını kullanır. Ek hesap, font, medya, eklenti veya çevrimiçi hizmet gerektiren işlevler ayrıca kurulum isteyebilir. Bu projeler erken geliştirme aşamasındadır; ilk kullanımdan önce örnek dosyayla dene ve özgün belgelerini koru. Arşivlenen paket değiştirilmeden alınmıştır; Ankh tarafından yeniden derlenmemiştir.",
-      "upstream": "storytold/wordcraft",
-      "releaseUrl": "https://github.com/rhecanyx/ankh-programs/releases/tag/wordcraft-v0.21.0",
-      "assets": [
-        {
-          "platform": "darwin",
-          "arch": "universal",
-          "name": "wordcraft-0.21.0-macos-universal.dmg",
-          "url": "https://github.com/rhecanyx/ankh-programs/releases/download/wordcraft-v0.21.0/wordcraft-0.21.0-macos-universal.dmg",
-          "size": 352929542,
-          "sha256": "e08639baa1e45eed3341e4a91bab37e76b5cfbc259dd856bf2881a0264823cfa"
-        },
-        {
-          "platform": "win32",
-          "arch": "x64",
-          "name": "wordcraft-0.21.0-windows-x64.msi",
-          "url": "https://github.com/rhecanyx/ankh-programs/releases/download/wordcraft-v0.21.0/wordcraft-0.21.0-windows-x64.msi",
-          "size": 136224768,
-          "sha256": "7736487f2704b2ca9e6e30d48e6173a59c70d49c5e60fbbdbf9b34e2e400ed51"
         }
       ]
     },
@@ -395,30 +367,58 @@
       ]
     },
     {
-      "id": "voicestudio",
-      "name": "VoiceStudio",
-      "version": "0.6.2",
-      "description": "Yerel yapay zekâ ses stüdyosudur. Metni seslendirme, izinli ses örneğinden ses klonlama, ses tasarlama, konuşmayı yazıya çevirme ve video dublajı gibi işler sunar. Ses işleme kendi bilgisayarında yapılır; hız seçilen modele, belleğe ve ekran kartına bağlıdır. Model ağırlıkları uygulama paketinden ayrı indirilir ve farklı lisanslara tabi olabilir. Ankh yalnız özgün kurulum dosyasını indirir; ses işleme veya model kurulumu yapmaz.",
-      "guide": "Apple Silicon Mac: macOS 13.3 veya üzeri gerekir; DMG’yi açıp VoiceStudio’yu Applications’a taşı. Intel Mac’te yerel yapay zekâ arka ucu desteklenmediğinden bu arşivde Intel paketi yoktur. Windows: Windows 10/11 x64 EXE kurulumunu çalıştır. Yaklaşık 10 GB boş alan ayır; bazı modeller daha fazla yer ve bellek ister. İlk açılış internetle Python ortamını, FFmpeg’i ve modelleri hazırlar; paketli sürüm için bunları elle kurman gerekmez. NVIDIA GPU isteğe bağlıdır; CPU ile daha yavaş çalışabilir. Bazı modeller ayrı hesap veya erişim onayı isteyebilir. Yalnız kullanma iznin olan sesleri klonla. Kaynak kod AGPL-3.0; model/çıktı hakları ayrıca değerlendirilir.",
-      "license": "AGPL-3.0",
-      "upstream": "debpalash/VoiceStudio",
-      "releaseUrl": "https://github.com/rhecanyx/ankh-programs/releases/tag/voicestudio-v0.6.2",
+      "id": "wordcraft",
+      "name": "WordCraft",
+      "version": "0.22.0",
+      "description": "Metin belgeleri hazırlamak ve düzenlemek için açık kaynaklı kelime işlemcidir. Şerit menü, stiller, tablolar, değişiklik izleme, başvurular ve adres mektup birleştirme gibi belge iş akışları sunar. DOCX dosyalarını okuyup yazabilir. Mektup, rapor ve benzeri belgeler için kullanılabilir; karmaşık Word belgelerinde sayfa düzeni, font ve özel özellik uyumluluğunu teslimden önce kontrol etmek gerekir.",
+      "license": "MIT OR Apache-2.0",
+      "guide": "Mac’te DMG’yi açıp WordCraft uygulamasını Applications klasörüne taşı. Windows’ta MSI kurulumunu çalıştır. Mac paketi Intel ve Apple Silicon içindir; Windows paketi x64 içindir. Program Ankh’tan bağımsız açılır ve kendi dosya/ayarlarını kullanır. Ek hesap, font, medya, eklenti veya çevrimiçi hizmet gerektiren işlevler ayrıca kurulum isteyebilir. Bu projeler erken geliştirme aşamasındadır; ilk kullanımdan önce örnek dosyayla dene ve özgün belgelerini koru. Arşivlenen paket değiştirilmeden alınmıştır; Ankh tarafından yeniden derlenmemiştir.",
+      "upstream": "storytold/wordcraft",
+      "releaseUrl": "https://github.com/rhecanyx/ankh-programs/releases/tag/wordcraft-v0.22.0",
       "assets": [
         {
           "platform": "darwin",
-          "arch": "arm64",
-          "name": "VoiceStudio-0.6.2-mac-arm64.dmg",
-          "url": "https://github.com/rhecanyx/ankh-programs/releases/download/voicestudio-v0.6.2/VoiceStudio-0.6.2-mac-arm64.dmg",
-          "size": 195913513,
-          "sha256": "0569bc9ccad889789125886ff6fe3c560e718dcdb1710ee4b038be95c7a14455"
+          "arch": "universal",
+          "name": "wordcraft-0.22.0-macos-universal.dmg",
+          "url": "https://github.com/rhecanyx/ankh-programs/releases/download/wordcraft-v0.22.0/wordcraft-0.22.0-macos-universal.dmg",
+          "size": 361799297,
+          "sha256": "b5814da59156c426652a74c939b60f925cda56da71b61d594e28c1e625a9f437"
         },
         {
           "platform": "win32",
           "arch": "x64",
-          "name": "VoiceStudio-0.6.2-win-x64.exe",
-          "url": "https://github.com/rhecanyx/ankh-programs/releases/download/voicestudio-v0.6.2/VoiceStudio-0.6.2-win-x64.exe",
-          "size": 177013888,
-          "sha256": "344a8563f2d1975e05fa6e804881ad049e9ccf1e3a10269d79376c4d71d712d0"
+          "name": "wordcraft-0.22.0-windows-x64.msi",
+          "url": "https://github.com/rhecanyx/ankh-programs/releases/download/wordcraft-v0.22.0/wordcraft-0.22.0-windows-x64.msi",
+          "size": 139055104,
+          "sha256": "c7bf247575257a006fc60ebdff803d18cdd74523a27685bc49160660453a9723"
+        }
+      ]
+    },
+    {
+      "id": "voicestudio",
+      "name": "VoiceStudio",
+      "version": "0.6.3",
+      "description": "Yerel yapay zekâ ses stüdyosudur. Metni seslendirme, izinli ses örneğinden ses klonlama, ses tasarlama, konuşmayı yazıya çevirme ve video dublajı gibi işler sunar. Ses işleme kendi bilgisayarında yapılır; hız seçilen modele, belleğe ve ekran kartına bağlıdır. Model ağırlıkları uygulama paketinden ayrı indirilir ve farklı lisanslara tabi olabilir. Ankh yalnız özgün kurulum dosyasını indirir; ses işleme veya model kurulumu yapmaz.",
+      "guide": "Apple Silicon Mac: macOS 13.3 veya üzeri gerekir; DMG’yi açıp VoiceStudio’yu Applications’a taşı. Intel Mac’te yerel yapay zekâ arka ucu desteklenmediğinden bu arşivde Intel paketi yoktur. Windows: Windows 10/11 x64 EXE kurulumunu çalıştır. Yaklaşık 10 GB boş alan ayır; bazı modeller daha fazla yer ve bellek ister. İlk açılış internetle Python ortamını, FFmpeg’i ve modelleri hazırlar; paketli sürüm için bunları elle kurman gerekmez. NVIDIA GPU isteğe bağlıdır; CPU ile daha yavaş çalışabilir. Bazı modeller ayrı hesap veya erişim onayı isteyebilir. Yalnız kullanma iznin olan sesleri klonla. Kaynak kod AGPL-3.0; model/çıktı hakları ayrıca değerlendirilir.",
+      "license": "AGPL-3.0",
+      "upstream": "debpalash/VoiceStudio",
+      "releaseUrl": "https://github.com/rhecanyx/ankh-programs/releases/tag/voicestudio-v0.6.3",
+      "assets": [
+        {
+          "platform": "darwin",
+          "arch": "arm64",
+          "name": "VoiceStudio-0.6.3-mac-arm64.dmg",
+          "url": "https://github.com/rhecanyx/ankh-programs/releases/download/voicestudio-v0.6.3/VoiceStudio-0.6.3-mac-arm64.dmg",
+          "size": 196069675,
+          "sha256": "1ada3d14735295ed3a0539c6d426f61b910dd1f05f4b47e5a91060d56bacab29"
+        },
+        {
+          "platform": "win32",
+          "arch": "x64",
+          "name": "VoiceStudio-0.6.3-win-x64.exe",
+          "url": "https://github.com/rhecanyx/ankh-programs/releases/download/voicestudio-v0.6.3/VoiceStudio-0.6.3-win-x64.exe",
+          "size": 177212498,
+          "sha256": "6cd58b69818fba0e997756b1059f9c19ca732e6e428f20a919b95593f31f2dab"
         }
       ]
     }
