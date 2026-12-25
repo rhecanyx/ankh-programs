@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-24T14:06:48.111Z",
+  "updatedAt": "2026-12-25T14:02:11.086Z",
   "programs": [
     {
       "id": "ghidra",
@@ -199,34 +199,6 @@
       ]
     },
     {
-      "id": "lightcraft",
-      "name": "LightCraft",
-      "version": "0.23.0",
-      "description": "Fotoğraf geliştirme ve renk düzenlemeye odaklanan dijital karanlık oda uygulamasıdır. Düzenlemeleri özgün dosyayı değiştirmeden tutan, tahribatsız bir çalışma yaklaşımı sunar. Pozlama, renk ve görüntü görünümü üzerinde çalışmak isteyen fotoğrafçılar için tasarlanmıştır. Piksel piksel çizim ve karmaşık montaj yerine fotoğrafın genel işlenmesine yöneliktir; özgün fotoğraflarının ayrıca yedeğini tutmalısın.",
-      "license": "MIT OR Apache-2.0",
-      "guide": "Mac’te DMG’yi açıp LightCraft uygulamasını Applications klasörüne taşı. Windows’ta MSI kurulumunu çalıştır. Mac paketi Intel ve Apple Silicon içindir; Windows paketi x64 içindir. Program Ankh’tan bağımsız açılır ve kendi dosya/ayarlarını kullanır. Ek hesap, font, medya, eklenti veya çevrimiçi hizmet gerektiren işlevler ayrıca kurulum isteyebilir. Bu projeler erken geliştirme aşamasındadır; ilk kullanımdan önce örnek dosyayla dene ve özgün belgelerini koru. Arşivlenen paket değiştirilmeden alınmıştır; Ankh tarafından yeniden derlenmemiştir.",
-      "upstream": "storytold/lightcraft",
-      "releaseUrl": "https://github.com/rhecanyx/ankh-programs/releases/tag/lightcraft-v0.23.0",
-      "assets": [
-        {
-          "platform": "darwin",
-          "arch": "universal",
-          "name": "lightcraft-0.23.0-macos-universal.dmg",
-          "url": "https://github.com/rhecanyx/ankh-programs/releases/download/lightcraft-v0.23.0/lightcraft-0.23.0-macos-universal.dmg",
-          "size": 330857924,
-          "sha256": "02b3d91b4cdc409cf423a0443906f275ee26993ee2705254f303dd2a001b5dc1"
-        },
-        {
-          "platform": "win32",
-          "arch": "x64",
-          "name": "lightcraft-0.23.0-windows-x64.msi",
-          "url": "https://github.com/rhecanyx/ankh-programs/releases/download/lightcraft-v0.23.0/lightcraft-0.23.0-windows-x64.msi",
-          "size": 127336448,
-          "sha256": "267cc12d5d7f6249bd26d47d7a6425d8b1b2d09fd5a152c11d8b06aac686e0da"
-        }
-      ]
-    },
-    {
       "id": "figcraft",
       "name": "FigCraft",
       "version": "0.21.0",
@@ -419,6 +391,34 @@
           "url": "https://github.com/rhecanyx/ankh-programs/releases/download/voicestudio-v0.6.3/VoiceStudio-0.6.3-win-x64.exe",
           "size": 177212498,
           "sha256": "6cd58b69818fba0e997756b1059f9c19ca732e6e428f20a919b95593f31f2dab"
+        }
+      ]
+    },
+    {
+      "id": "lightcraft",
+      "name": "LightCraft",
+      "version": "0.24.0",
+      "description": "Fotoğraf geliştirme ve renk düzenlemeye odaklanan dijital karanlık oda uygulamasıdır. Düzenlemeleri özgün dosyayı değiştirmeden tutan, tahribatsız bir çalışma yaklaşımı sunar. Pozlama, renk ve görüntü görünümü üzerinde çalışmak isteyen fotoğrafçılar için tasarlanmıştır. Piksel piksel çizim ve karmaşık montaj yerine fotoğrafın genel işlenmesine yöneliktir; özgün fotoğraflarının ayrıca yedeğini tutmalısın.",
+      "license": "MIT OR Apache-2.0",
+      "guide": "Mac’te DMG’yi açıp LightCraft uygulamasını Applications klasörüne taşı. Windows’ta MSI kurulumunu çalıştır. Mac paketi Intel ve Apple Silicon içindir; Windows paketi x64 içindir. Program Ankh’tan bağımsız açılır ve kendi dosya/ayarlarını kullanır. Ek hesap, font, medya, eklenti veya çevrimiçi hizmet gerektiren işlevler ayrıca kurulum isteyebilir. Bu projeler erken geliştirme aşamasındadır; ilk kullanımdan önce örnek dosyayla dene ve özgün belgelerini koru. Arşivlenen paket değiştirilmeden alınmıştır; Ankh tarafından yeniden derlenmemiştir.",
+      "upstream": "storytold/lightcraft",
+      "releaseUrl": "https://github.com/rhecanyx/ankh-programs/releases/tag/lightcraft-v0.24.0",
+      "assets": [
+        {
+          "platform": "darwin",
+          "arch": "universal",
+          "name": "lightcraft-0.24.0-macos-universal.dmg",
+          "url": "https://github.com/rhecanyx/ankh-programs/releases/download/lightcraft-v0.24.0/lightcraft-0.24.0-macos-universal.dmg",
+          "size": 359401701,
+          "sha256": "f8380c7fade46c69812e5a6e338481cbd492ead479fcacf48087a82023625602"
+        },
+        {
+          "platform": "win32",
+          "arch": "x64",
+          "name": "lightcraft-0.24.0-windows-x64.msi",
+          "url": "https://github.com/rhecanyx/ankh-programs/releases/download/lightcraft-v0.24.0/lightcraft-0.24.0-windows-x64.msi",
+          "size": 137617408,
+          "sha256": "cd9ac4be1f4e5592d82caa10f980ea9be9436b5e3aeaecdaa53e53c68a079afb"
         }
       ]
     }
