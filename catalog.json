@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-25T14:02:11.086Z",
+  "updatedAt": "2026-12-26T13:26:43.329Z",
   "programs": [
     {
       "id": "ghidra",
@@ -55,34 +55,6 @@
           "url": "https://github.com/rhecanyx/ankh-programs/releases/download/soundcraft-v0.21.0/soundcraft-0.21.0-windows-x64.msi",
           "size": 20967424,
           "sha256": "fa874765eec18bdb23ae71312e465bc4216fe7391daab25445352769f3a0dddb"
-        }
-      ]
-    },
-    {
-      "id": "deckcraft",
-      "name": "DeckCraft",
-      "version": "0.20.0",
-      "description": "Slayt tabanlı sunum hazırlama ve tam ekran sunma uygulamasıdır. Tema, yerleşim, şekil, görsel, tablo, grafik, geçiş ve animasyonlarla bir sunum oluşturabilirsin. PPTX dosyalarını açıp kaydetmeyi destekler. İş veya eğitim sunumları için kullanılabilir; başka programdan gelen karmaşık sunumlarda fontları, yerleşimi ve animasyonları sunumdan önce gözden geçirmek gerekir.",
-      "license": "MIT OR Apache-2.0",
-      "guide": "Mac’te DMG’yi açıp DeckCraft uygulamasını Applications klasörüne taşı. Windows’ta MSI kurulumunu çalıştır. Mac paketi Intel ve Apple Silicon içindir; Windows paketi x64 içindir. Program Ankh’tan bağımsız açılır ve kendi dosya/ayarlarını kullanır. Ek hesap, font, medya, eklenti veya çevrimiçi hizmet gerektiren işlevler ayrıca kurulum isteyebilir. Bu projeler erken geliştirme aşamasındadır; ilk kullanımdan önce örnek dosyayla dene ve özgün belgelerini koru. Arşivlenen paket değiştirilmeden alınmıştır; Ankh tarafından yeniden derlenmemiştir.",
-      "upstream": "storytold/deckcraft",
-      "releaseUrl": "https://github.com/rhecanyx/ankh-programs/releases/tag/deckcraft-v0.20.0",
-      "assets": [
-        {
-          "platform": "darwin",
-          "arch": "universal",
-          "name": "deckcraft-0.20.0-macos-universal.dmg",
-          "url": "https://github.com/rhecanyx/ankh-programs/releases/download/deckcraft-v0.20.0/deckcraft-0.20.0-macos-universal.dmg",
-          "size": 124264814,
-          "sha256": "e820ee8f0d4cf938de1e759607a45e6361111c938eca1491c796d5825d6ead86"
-        },
-        {
-          "platform": "win32",
-          "arch": "x64",
-          "name": "deckcraft-0.20.0-windows-x64.msi",
-          "url": "https://github.com/rhecanyx/ankh-programs/releases/download/deckcraft-v0.20.0/deckcraft-0.20.0-windows-x64.msi",
-          "size": 87953408,
-          "sha256": "4b0d6145aa062b7ad6343b4602b2cdfb3c35be062d22e39ff17f346062a84c56"
         }
       ]
     },
@@ -419,6 +391,34 @@
           "url": "https://github.com/rhecanyx/ankh-programs/releases/download/lightcraft-v0.24.0/lightcraft-0.24.0-windows-x64.msi",
           "size": 137617408,
           "sha256": "cd9ac4be1f4e5592d82caa10f980ea9be9436b5e3aeaecdaa53e53c68a079afb"
+        }
+      ]
+    },
+    {
+      "id": "deckcraft",
+      "name": "DeckCraft",
+      "version": "0.21.0",
+      "description": "Slayt tabanlı sunum hazırlama ve tam ekran sunma uygulamasıdır. Tema, yerleşim, şekil, görsel, tablo, grafik, geçiş ve animasyonlarla bir sunum oluşturabilirsin. PPTX dosyalarını açıp kaydetmeyi destekler. İş veya eğitim sunumları için kullanılabilir; başka programdan gelen karmaşık sunumlarda fontları, yerleşimi ve animasyonları sunumdan önce gözden geçirmek gerekir.",
+      "license": "MIT OR Apache-2.0",
+      "guide": "Mac’te DMG’yi açıp DeckCraft uygulamasını Applications klasörüne taşı. Windows’ta MSI kurulumunu çalıştır. Mac paketi Intel ve Apple Silicon içindir; Windows paketi x64 içindir. Program Ankh’tan bağımsız açılır ve kendi dosya/ayarlarını kullanır. Ek hesap, font, medya, eklenti veya çevrimiçi hizmet gerektiren işlevler ayrıca kurulum isteyebilir. Bu projeler erken geliştirme aşamasındadır; ilk kullanımdan önce örnek dosyayla dene ve özgün belgelerini koru. Arşivlenen paket değiştirilmeden alınmıştır; Ankh tarafından yeniden derlenmemiştir.",
+      "upstream": "storytold/deckcraft",
+      "releaseUrl": "https://github.com/rhecanyx/ankh-programs/releases/tag/deckcraft-v0.21.0",
+      "assets": [
+        {
+          "platform": "darwin",
+          "arch": "universal",
+          "name": "deckcraft-0.21.0-macos-universal.dmg",
+          "url": "https://github.com/rhecanyx/ankh-programs/releases/download/deckcraft-v0.21.0/deckcraft-0.21.0-macos-universal.dmg",
+          "size": 276951864,
+          "sha256": "7f1dc6aa65dc8f5bce734c2b322a978c11e951830fd3d0ccf06d6b993ba31609"
+        },
+        {
+          "platform": "win32",
+          "arch": "x64",
+          "name": "deckcraft-0.21.0-windows-x64.msi",
+          "url": "https://github.com/rhecanyx/ankh-programs/releases/download/deckcraft-v0.21.0/deckcraft-0.21.0-windows-x64.msi",
+          "size": 105877504,
+          "sha256": "3e8de91966d3a4bb2ba2088be6564ba12df9c2d2278bd374ab38ff8851971e54"
         }
       ]
     }
